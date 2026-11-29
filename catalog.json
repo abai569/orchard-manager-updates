@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "apps": [
     {
       "key": "desktop",
@@ -87,18 +87,18 @@
     },
     {
       "key": "juguo",
-      "name": "juguo-tv-3.3.4.apk",
+      "name": "juguo-tv-3.3.5.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.4",
-      "versionCode": 393,
+      "versionName": "3.3.5",
+      "versionCode": 401,
       "minSdk": 19,
-      "size": 3609620,
-      "sha256": "aaa774bc986b5b5c3131369823167b4a286c987764314354d8fec7f6b809019c",
+      "size": 3613499,
+      "sha256": "b76e2fe724b87f24f3dff6efbec56e5f55542542553000bfb6fe63a0e92bda10",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.4/%E6%A9%98%E6%9E%9Ctv-3.3.4.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.4/juguo-tv-3.3.4.apk",
-        "https://gh.monlor.com/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.4/juguo-tv-3.3.4.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.4/juguo-tv-3.3.4.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/%E6%A9%98%E6%9E%9Ctv-3.3.5.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk",
+        "https://gh.monlor.com/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk"
       ]
     },
     {
