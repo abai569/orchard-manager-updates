@@ -95,10 +95,10 @@
       "size": 3618560,
       "sha256": "82b0ca160e223557ca6a5a727d2f6bb3eceb72d99a564678f3746fb9c97335c8",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.6/%E6%A9%98%E6%9E%9Ctv-3.3.6.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk",
-        "https://gh.monlor.com/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk"
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.3.6/%E6%A9%98%E6%9E%9Ctv-3.3.6.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguo-tv-3.3.6.apk"
       ],
       "notes": "本次升级内容：\n· 电视端弹窗统一深色圆角，底部按钮统一「取消」\n· 遥控器选中确认/取消有明显高亮，不再看不出选中\n· 首次启动选设备类型点一下即生效，不用再按确认\n· 播放地址失效时自动重新取流，减少播放失败\n· 升级弹窗显示本次更新内容"
     },
