@@ -99,7 +99,8 @@
         "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk",
         "https://gh.monlor.com/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk",
         "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk"
-      ]
+      ],
+      "notes": "本次升级内容：\n· 播放地址失效时自动重新取流，减少播放失败\n· 版本更新弹窗：重新检查不关窗，失败提示更清楚\n· 设置/榜单/历史页刷新不再跳回顶部\n· 手机端弹窗统一白色圆角样式\n· 电视端控制栏弹窗加圆角，取消/确认焦点高亮\n· 设备类型改为界面形态选择，首次启动直接选"
     },
     {
       "key": "file",
