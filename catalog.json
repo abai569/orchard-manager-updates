@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙桌面",
       "packageName": "app.chenglong.tv",
-      "versionName": "1.5.8",
-      "versionCode": 254,
+      "versionName": "1.5.9",
+      "versionCode": 255,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "1.5.8",
-          "versionCode": 254,
-          "name": "orange-desktop-1.5.8.apk",
-          "size": 7202875,
-          "sha256": "77f096e4cd9c97431394fe3ae973511eefe7b07baef791f45b2bc28229551b78",
+          "versionName": "1.5.9",
+          "versionCode": 255,
+          "name": "orange-desktop-1.5.9.apk",
+          "size": 7208063,
+          "sha256": "6de2f2afb040e813e2394f71eb3dca995a80e6309287f5f1a58d7a46a4429e1a",
           "urls": [
-            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk"
+            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9.apk",
+            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9.apk",
+            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9.apk",
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "orange-desktop-1.5.8-g.apk",
-          "size": 7206469,
-          "sha256": "fd20aaec6724199a38b97da3e1acb010c65967df23032252ce57fa6dc3257f22",
+          "name": "orange-desktop-1.5.9-g.apk",
+          "size": 7208068,
+          "sha256": "e405d7063e76fae74ebfc09ae86b534e2a638ce82676d4ea0370505ce778f26c",
           "urls": [
-            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk"
+            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9-g.apk",
+            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9-g.apk",
+            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9-g.apk",
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.9/255/orange-desktop-1.5.9-g.apk"
           ],
-          "versionName": "1.5.8-guard",
-          "versionCode": 254,
+          "versionName": "1.5.9-guard",
+          "versionCode": 255,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -51,8 +51,8 @@
           "urls": [
             "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
             "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk"
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
+            "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk"
           ],
           "packageName": "app.chenglong.tv.lite",
           "versionName": "1.5.1",
@@ -60,14 +60,14 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-11-28"
+      "updated": "2026-11-30"
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.4.apk",
+      "name": "orange-ime-2.8.3.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.4",
-      "versionCode": 20845,
+      "versionName": "2.8.3",
+      "versionCode": 20830,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -76,32 +76,30 @@
         "x86",
         "x86_64"
       ],
-      "size": 7952225,
-      "sha256": "12c872343ddb793932329cca0c736e8b9d732b366a09986d9835e6ae417cc4fc",
+      "size": 7946869,
+      "sha256": "7f874d17f67c700397deda99acf6c1f2f5a5b40d75acdcd8cc9285248a1484e0",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk"
-      ],
-      "notes": "本次升级内容：\n· 截图全链路重构：投影已授权直出，未授权先静默尝试 ADB/shell，都不行才弹一次授权\n· 新增 shell 截图通道：免 root 免授权弹窗，screencap 被阉割的盒子和智能屏也能截\n· 修复「截图截到输入法自己」「弹窗后要再点一次才出图」\n· 慢设备截图预算放宽，老版 adbd 的流污染问题彻底修复（JPEG 本地直读）\n· 电视未开 ADB 时不受影响，投影授权一次后永久直出"
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
+        "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk"
+      ]
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.3.6.apk",
+      "name": "juguo-tv-3.3.3.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.6",
-      "versionCode": 407,
+      "versionName": "3.3.3",
+      "versionCode": 388,
       "minSdk": 19,
-      "size": 3618560,
-      "sha256": "82b0ca160e223557ca6a5a727d2f6bb3eceb72d99a564678f3746fb9c97335c8",
+      "size": 3592909,
+      "sha256": "4c432a9083a9e8e395b64dbd8a00acfeaca087b5390f2a7ac1b6dc8573275ad7",
       "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguotv-3.3.6.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguotv-3.3.6.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguotv-3.3.6.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.3.6/juguotv-3.3.6.apk"
-      ],
-      "notes": "本次升级内容：\n· 电视端弹窗统一深色圆角，底部按钮统一「取消」\n· 遥控器选中确认/取消有明显高亮，不再看不出选中\n· 首次启动选设备类型点一下即生效，不用再按确认\n· 播放地址失效时自动重新取流，减少播放失败\n· 升级弹窗显示本次更新内容"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/%E6%A9%98%E6%9E%9Ctv-3.3.3.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk"
+      ]
     },
     {
       "key": "file",
@@ -114,8 +112,8 @@
       "sha256": "443e088719041cc8938d05338f9f96fc06740444499e3c5abe449981022edf37",
       "urls": [
         "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
+        "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://chfs.abai.eu.org/xbwjglq.apk"
       ]
     }
