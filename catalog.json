@@ -64,10 +64,10 @@
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.3.apk",
+      "name": "orange-ime-2.8.4.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.3",
-      "versionCode": 20830,
+      "versionName": "2.8.4",
+      "versionCode": 20845,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -76,14 +76,15 @@
         "x86",
         "x86_64"
       ],
-      "size": 7946869,
-      "sha256": "7f874d17f67c700397deda99acf6c1f2f5a5b40d75acdcd8cc9285248a1484e0",
+      "size": 7952225,
+      "sha256": "12c872343ddb793932329cca0c736e8b9d732b366a09986d9835e6ae417cc4fc",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.3/orange-ime-2.8.3.apk"
-      ]
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk"
+      ],
+      "notes": "本次升级内容：\n· 截图全链路重构：投影已授权直出，未授权先静默尝试 ADB/shell，都不行才弹一次授权\n· 新增 shell 截图通道：免 root 免授权弹窗，screencap 被阉割的盒子和智能屏也能截\n· 修复「截图截到输入法自己」「弹窗后要再点一次才出图」\n· 慢设备截图预算放宽，老版 adbd 的流污染问题彻底修复（JPEG 本地直读）\n· 电视未开 ADB 时不受影响，投影授权一次后永久直出"
     },
     {
       "key": "juguo",
