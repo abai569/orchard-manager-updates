@@ -90,10 +90,10 @@
       "name": "juguo-tv-3.3.5.apk",
       "packageName": "com.juguo.tv",
       "versionName": "3.3.5",
-      "versionCode": 403,
+      "versionCode": 405,
       "minSdk": 19,
-      "size": 3614815,
-      "sha256": "a7ff74f06b7a75d35a2f70c18d89d4f6dc5e7e2c27c777927d03950d829331e6",
+      "size": 3617680,
+      "sha256": "f87a05250164caab068bc9be1187043beae44b87c87ed11e0f935b7da975244a",
       "urls": [
         "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/%E6%A9%98%E6%9E%9Ctv-3.3.5.apk",
         "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.5/juguo-tv-3.3.5.apk",
