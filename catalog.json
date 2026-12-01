@@ -87,19 +87,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguo-tv-3.3.3.apk",
+      "name": "juguotv-3.3.7.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.3",
-      "versionCode": 388,
+      "versionName": "3.3.7",
+      "versionCode": 414,
       "minSdk": 19,
-      "size": 3592909,
-      "sha256": "4c432a9083a9e8e395b64dbd8a00acfeaca087b5390f2a7ac1b6dc8573275ad7",
+      "size": 3826715,
+      "sha256": "276de3dfe2ed51d5be31015de672e6d291a7986c2e69fef93f3285591815f27f",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/%E6%A9%98%E6%9E%9Ctv-3.3.3.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.3/juguo-tv-3.3.3.apk"
-      ]
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk"
+      ],
+      "notes": "· 设备身份改成每台设备自己的：以前所有用户共用一套写死的 ID，被平台限制后大家一起看不了\n· 设置里新增「设备ID信息」，显示当前 ID，可一键重置换新身份，或填官方 App 里的 device_id\n· 播放失败时提示会直接告诉你去哪里重置身份\n· 修复封面反复重新下载、切站点重载封面、返回详情后焦点跳走\n· 红果的榜单、历史、收藏统一：左上角显示名次，下方显示「热度 · 全30集」\n· 每站每分类首屏统一 48 部，刷新按钮下方显示已加载多少部"
     },
     {
       "key": "file",
