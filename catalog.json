@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "apps": [
     {
       "key": "desktop",
@@ -87,20 +87,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.3.7.apk",
+      "name": "juguotv-3.3.8.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.7",
-      "versionCode": 414,
+      "versionName": "3.3.8",
+      "versionCode": 3380,
       "minSdk": 19,
-      "size": 3826715,
-      "sha256": "276de3dfe2ed51d5be31015de672e6d291a7986c2e69fef93f3285591815f27f",
+      "size": 3827719,
+      "sha256": "d0a174252d39b467cd149a90810edfcf1455531291f41cf3f5862982d4593113",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.7/juguotv-3.3.7.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk"
       ],
-      "notes": "· 设备身份改成每台设备自己的：以前所有用户共用一套写死的 ID，被平台限制后大家一起看不了\n· 设置里新增「设备ID信息」，显示当前 ID，可一键重置换新身份，或填官方 App 里的 device_id\n· 播放失败时提示会直接告诉你去哪里重置身份\n· 修复封面反复重新下载、切站点重载封面、返回详情后焦点跳走\n· 红果的榜单、历史、收藏统一：左上角显示名次，下方显示「热度 · 全30集」\n· 每站每分类首屏统一 48 部，刷新按钮下方显示已加载多少部"
+      "notes": "· 应用里所有联系方式都去掉了\n· 黄果改用站方备用图床，封面不再大面积空白\n· 修复黄果二级分类点进去是空的\n· 站点页分类横条点了后面不再自己滚回最前面"
     },
     {
       "key": "file",
@@ -116,6 +116,23 @@
         "https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://chfs.abai.eu.org/xbwjglq.apk"
+      ]
+    },
+    {
+      "key": "juguo-pro",
+      "name": "juguotvpro-3.3.8.apk",
+      "packageName": "com.juguo.tvpro",
+      "versionName": "3.3.8",
+      "versionCode": 3380,
+      "minSdk": 21,
+      "size": 7288008,
+      "sha256": "dba6eaad097185544a0c2517d6d4d94d4fa661ef77b6070f5817b4967fe64f74",
+      "notes": "· 站点功能需要授权码激活（连点 6 次站点入口，一个码只能用一次，激活后长期有效）\n· 设置里新增「站点加密」，可查看授权状态、重新输入授权码\n· 包名改为 com.juguo.tvpro，属于新应用，装之前请先卸载旧版 Pro\n· 应用里所有联系方式都去掉了\n· 黄果的分类改用站方标签，点了真的按分类出内容\n· 修复黄果封面空白、二级分类点进去是空的\n· 站点页分类横条点了后面不再自己滚回最前面",
+      "urls": [
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk"
       ]
     }
   ],
