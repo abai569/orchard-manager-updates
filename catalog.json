@@ -120,19 +120,19 @@
     },
     {
       "key": "juguo-pro",
-      "name": "juguotvpro-3.3.8.apk",
+      "name": "juguotvpro-3.3.8.1.apk",
       "packageName": "com.juguo.tvpro",
-      "versionName": "3.3.8",
-      "versionCode": 3381,
+      "versionName": "3.3.8.1",
+      "versionCode": 3382,
       "minSdk": 21,
-      "size": 7288622,
-      "sha256": "d3fae62fe7bb9c71159ec2c019cb0cd5e70e5943cde3de649cc86df983826b5b",
-      "notes": "· 站点功能需要授权码才能用：连点 6 次站点入口输入站方发的码即可激活，一个码只能用一次，激活后长期有效\n· 设置里新增「站点加密」，能看到授权状态、也能重新输入授权码\n· 包名改为 com.juguo.tvpro，属于新应用，装之前请先卸载旧版 Pro\n· 应用里不显示任何联系方式\n· 黄果的分类改成站方标签（穿越/重生/都市/霸总/逆袭/校园），点了真的按分类出内容\n· 站点页的分类横条点了后面不再自己滚回最前面，切到别的导航再切回来也停在原位\n· 详情页的标签不再显示 em 这类标记\n· 站点封面取不到图时自动换站方备用图床、换解析方式重试\n· 修复黄果封面大面积空白、二级分类点进去是空的\n· 支持在线更新",
+      "size": 7288953,
+      "sha256": "c93c1a73731b05c9c46dfc08a68475cf82afc9943fb3e60ff1d022d5586ee1d3",
+      "notes": "· 电视端设置里的「站点加密」之前遥控器走不到，现在能选中了\n· 用永久授权码激活后，有时只显示 30 天：现在认准「永久」套餐，显示为已授权（永久）\n· 发现新版本的提示不再有「确认」按钮，只剩「取消」；点了取消之后这个版本就不再自动提醒了",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotvpro-3.3.8.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk"
       ]
     }
   ],
