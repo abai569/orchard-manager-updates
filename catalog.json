@@ -87,20 +87,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.3.8.3.apk",
+      "name": "juguotv-3.3.8.4.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.8.3",
-      "versionCode": 3383,
+      "versionName": "3.3.8.4",
+      "versionCode": 3384,
       "minSdk": 19,
-      "size": 3829950,
-      "sha256": "a76415df97c0b2ce4b94dfa79ddeb5722a7960d33c74e90cdb9b30d820d3fe00",
+      "size": 3830832,
+      "sha256": "8584c3a63ba4d34b134add9f0bd8293035620b55a158f4a7b1a1ef6320485601",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotv-3.3.8.3.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotv-3.3.8.3.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotv-3.3.8.3.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotv-3.3.8.3.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotv-3.3.8.4.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotv-3.3.8.4.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotv-3.3.8.4.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotv-3.3.8.4.apk"
       ],
-      "notes": "· 发现新版本的提示，右下角改成两个按钮：左边「稍后更新」，右边「下载安装」；选「稍后更新」后这个版本不再自动提醒\n· 设置里的「版本与更新」，右下角改成两个挨在一起靠右的按钮：「下载安装」和「重新检查」（重新检查只刷新提示，不弹窗）"
+      "notes": "· 修复播放取流变慢甚至取不到：平台收紧了旧的取流地址，现在改用还能出片的新地址，起播快了\n· 发现新版本的提示，右下角改成两个挨在一起靠右的按钮：左边「下载安装」，右边「稍后更新」\n· 设置里的「版本与更新」，右下角改成「下载安装」和「重新检查」两个靠右按钮；没有新版本时左边显示「关闭」"
     },
     {
       "key": "file",
@@ -120,19 +120,19 @@
     },
     {
       "key": "juguo-pro",
-      "name": "juguotvpro-3.3.8.3.apk",
+      "name": "juguotvpro-3.3.8.4.apk",
       "packageName": "com.juguo.tvpro",
-      "versionName": "3.3.8.3",
-      "versionCode": 3383,
+      "versionName": "3.3.8.4",
+      "versionCode": 3384,
       "minSdk": 21,
-      "size": 7289759,
-      "sha256": "cb308a26d864266b96e43fcbd501b5e1593c97a22c92a0b4c5c6b1bdfad606b7",
-      "notes": "· 发现新版本的提示，右下角改成两个按钮：左边「稍后更新」，右边「下载安装」；选「稍后更新」后这个版本不再自动提醒\n· 设置里的「版本与更新」，右下角改成两个挨在一起靠右的按钮：「下载安装」和「重新检查」（重新检查只刷新提示，不弹窗）\n· 电视端版本面板里那个大按钮「下载并安装」去掉了，改成面板右下角两个小按钮；扫码二维码保留",
+      "size": 7290033,
+      "sha256": "0192c8839ae18b9df2b2f29824e0350961786e92e2c83de079273b8aaa1f4968",
+      "notes": "· 修复播放取流变慢甚至取不到：平台收紧了旧的取流地址，现在改用还能出片的新地址，起播快了\n· 发现新版本的提示，右下角改成两个挨在一起靠右的按钮：左边「下载安装」，右边「稍后更新」\n· 设置里的「版本与更新」，右下角改成「下载安装」和「重新检查」两个靠右按钮；没有新版本时左边显示「关闭」\n· 电视端版本面板里那个大按钮「下载并安装」去掉了，改成面板右下角两个小按钮；扫码二维码保留",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotvpro-3.3.8.3.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotvpro-3.3.8.3.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotvpro-3.3.8.3.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.3/juguotvpro-3.3.8.3.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotvpro-3.3.8.4.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotvpro-3.3.8.4.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotvpro-3.3.8.4.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.4/juguotvpro-3.3.8.4.apk"
       ]
     }
   ],
