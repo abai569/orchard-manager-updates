@@ -87,20 +87,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.3.8.apk",
+      "name": "juguotv-3.3.8.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.3.8",
-      "versionCode": 3381,
+      "versionName": "3.3.8.2",
+      "versionCode": 3382,
       "minSdk": 19,
-      "size": 3828841,
-      "sha256": "c792876e09e82d4dfb7019e83f62e3471837a6d0e4cc2580c30a505c0986a560",
+      "size": 3829080,
+      "sha256": "25c972661f7a4b2c8c4fd01b44506d4ae025537bf3d052fbfaaecdc2ca407751",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8/juguotv-3.3.8.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotv-3.3.8.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotv-3.3.8.2.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotv-3.3.8.2.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotv-3.3.8.2.apk"
       ],
-      "notes": "· 设置里的「反馈」入口恢复显示（上一包误把它去掉了）\n· 本轮红果的播放、取流、首页、榜单、搜索没有改动"
+      "notes": "· 发现新版本的提示不再有「确认」按钮，只剩「取消」；点了取消之后这个版本就不再自动提醒了（想更新可以去设置里的「版本与更新」）"
     },
     {
       "key": "file",
@@ -120,19 +120,19 @@
     },
     {
       "key": "juguo-pro",
-      "name": "juguotvpro-3.3.8.1.apk",
+      "name": "juguotvpro-3.3.8.2.apk",
       "packageName": "com.juguo.tvpro",
-      "versionName": "3.3.8.1",
+      "versionName": "3.3.8.2",
       "versionCode": 3382,
       "minSdk": 21,
-      "size": 7288953,
-      "sha256": "c93c1a73731b05c9c46dfc08a68475cf82afc9943fb3e60ff1d022d5586ee1d3",
+      "size": 7288937,
+      "sha256": "e3291c43165b85beb991fdbadea19d9eb216544038f42213eaed0fa6eceb7439",
       "notes": "· 电视端设置里的「站点加密」之前遥控器走不到，现在能选中了\n· 用永久授权码激活后，有时只显示 30 天：现在认准「永久」套餐，显示为已授权（永久）\n· 发现新版本的提示不再有「确认」按钮，只剩「取消」；点了取消之后这个版本就不再自动提醒了",
       "urls": [
-        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
-        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
-        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk",
-        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.1/juguotvpro-3.3.8.1.apk"
+        "https://gitee.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotvpro-3.3.8.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotvpro-3.3.8.2.apk",
+        "https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotvpro-3.3.8.2.apk",
+        "https://ghfast.top/https://github.com/abai569/hongguotv-updates/releases/download/kotlin-v3.3.8.2/juguotvpro-3.3.8.2.apk"
       ]
     }
   ],
