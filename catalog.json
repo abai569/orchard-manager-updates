@@ -4,10 +4,10 @@
   "apps": [
     {
       "key": "desktop",
-      "name": "橙龙桌面",
+      "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "1.5.8",
-      "versionCode": 254,
+      "versionName": "2.0.2",
+      "versionCode": 291,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "1.5.8",
-          "versionCode": 254,
-          "name": "orange-desktop-1.5.8.apk",
-          "size": 7202875,
-          "sha256": "77f096e4cd9c97431394fe3ae973511eefe7b07baef791f45b2bc28229551b78",
+          "versionName": "2.0.2",
+          "versionCode": 291,
+          "name": "ChenglongTV-2.0.2.apk",
+          "size": 10171990,
+          "sha256": "7b5d64ab15f48ea5e70f81d301f7aff4fe7902335c5c67cd874e5245466148b0",
           "urls": [
-            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "orange-desktop-1.5.8-g.apk",
-          "size": 7206469,
-          "sha256": "fd20aaec6724199a38b97da3e1acb010c65967df23032252ce57fa6dc3257f22",
+          "name": "ChenglongTV-2.0.2-G.apk",
+          "size": 10171104,
+          "sha256": "3f04f450819879ca5ccb446100e307e1e23f36a49a1a254f3b65e3f2242824c0",
           "urls": [
-            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.8/254/orange-desktop-1.5.8-g.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk"
           ],
-          "versionName": "1.5.8-guard",
-          "versionCode": 254,
+          "versionName": "2.0.2-guard",
+          "versionCode": 291,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -51,8 +51,8 @@
           "urls": [
             "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
             "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
-            "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk"
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk",
+            "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.1/190/orange-desktop-1.5.1-l.apk"
           ],
           "packageName": "app.chenglong.tv.lite",
           "versionName": "1.5.1",
@@ -60,7 +60,17 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-11-28"
+      "updated": "2026-12-05",
+      "notes": [
+        "普通版也能一键补齐守护授权：用量统计、通知监听、悬浮窗、自启动、安全设置一次开齐",
+        "普通版点一次「自动开启桌面守护」会尝试把自己设为系统默认桌面，不行就打开系统默认应用页",
+        "后台自动复查授权是否被系统回收，回收了悄悄写回去",
+        "修复：已有一项授权时不再卡住，缺什么补什么",
+        "修复：按钮位置提示由「点上方」改成「点下面」",
+        "守护体检显示 5 项，不再重复列无障碍",
+        "此前：视频壁纸循环不再闪，改名后老版本也能下载升级",
+        "此前：锦鲤池塘、小猫钓鱼、屏保素材库等新玩法"
+      ]
     },
     {
       "key": "ime",
@@ -119,5 +129,18 @@
         "https://chfs.abai.eu.org/xbwjglq.apk"
       ]
     }
-  ]
+  ],
+  "pond": {
+    "key": "pond",
+    "versionName": "1.2.9",
+    "name": "MoYu-1.2.9-Web.zip",
+    "size": 9026325,
+    "sha256": "3fb07e4df79b2c3391d96b397d64dfe25a7cd813eac2e93eb2e33bd04a2aceb4",
+    "urls": [
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip"
+    ]
+  }
 }
