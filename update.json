@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 190,
-  "versionName": "1.5.4",
+  "versionCode": 191,
+  "versionName": "1.5.5",
   "minSdk": 21,
-  "tag": "manager-v1.5.4",
+  "tag": "manager-v1.5.5",
   "apk": {
-    "name": "orange-manager-1.5.4.apk",
+    "name": "orange-manager-1.5.5.apk",
     "size": 18886316,
-    "sha256": "af005195f423516b3cf6967664f9d804d2e82cb55a3f073f5726aeb6ce25d8b6",
+    "sha256": "0a53b8871cde311d1c8cfa6505dbebe73e106023d467f5c3ff7997949b752bf5",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.4/orange-manager-1.5.4.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.4/orange-manager-1.5.4.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.4/orange-manager-1.5.4.apk",
-      "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.4/orange-manager-1.5.4.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk"
     ]
   },
-  "notes": "# 橙龙桌面工具 1.5.4（190）\n\n- 调整 ADB 首次连接握手参数，对齐应用管家远程连接实现。\n- 调整授权应答：首次发送签名，后续认证请求持续发送同一把公钥，等待电视确认授权。\n- 完善连接日志，记录失败阶段、耗时和认证次数，方便排查连接问题。\n\n说明：尚未复现粉丝设备的首次授权失败场景，本版不宣称已彻底修复该故障。\n"
+  "notes": "# 橙龙桌面工具 1.5.5（191）\n\n- 开启守护前先把电视的 USB 调试开关重新打开一遍（TCL / 创维 / 海信等各品牌属性都试），再去连本机 ADB。以前部分电视 ADB 没开、或还记着上次授权时，点「自动开启桌面守护」弹不出授权窗。\n- 另外修了同一路径上的一处问题：连接失败后重试时，旧连接没有释放，第二次会一直卡在「正在连接」。\n"
 }
