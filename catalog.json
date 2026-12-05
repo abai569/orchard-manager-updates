@@ -51,8 +51,7 @@
           "urls": [
             "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
             "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
-            "https://ghfast.top/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk"
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk"
           ],
           "packageName": "app.chenglong.tv.lite",
           "versionName": "1.5.3",
