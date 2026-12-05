@@ -20,8 +20,8 @@
           "versionName": "2.0.4",
           "versionCode": 293,
           "name": "ChenglongTV-2.0.3.apk",
-          "size": 10176732,
-          "sha256": "fc548fdd5aba8fc1f5db5704463a05cf609d54f59af7b3ac08f3e5c5bc2adef8",
+          "size": 10194448,
+          "sha256": "162b6608e8e8ad198d45fce6ccd7be0b15d4fee902a852b86b83d2856d77a046",
           "urls": [
             "https://gitee.com/abai569/chenglongtv/releases/download/2.0.4/293/ChenglongTV-2.0.4.apk",
             "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.4/293/ChenglongTV-2.0.4.apk",
@@ -32,8 +32,8 @@
         },
         "guard": {
           "name": "ChenglongTV-2.0.3-G.apk",
-          "size": 10176112,
-          "sha256": "3f2edea8b0101b0a1bddd8bfb44eaaf3f4852e6b2233f2329c14c8d5cdad4093",
+          "size": 10194072,
+          "sha256": "8a980af7092a1a83c900435980ed12f9ee347501c76afe3d41fd97ac77b5d390",
           "urls": [
             "https://gitee.com/abai569/chenglongtv/releases/download/2.0.4/293/ChenglongTV-2.0.4-G.apk",
             "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.4/293/ChenglongTV-2.0.4-G.apk",
@@ -126,6 +126,21 @@
         "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
         "https://chfs.abai.eu.org/xbwjglq.apk"
+      ]
+    },
+    {
+      "key": "appmanager",
+      "name": "应用管家",
+      "packageName": "com.yunpan.appmanage",
+      "versionName": "1.9.3",
+      "versionCode": 1933,
+      "minSdk": 17,
+      "size": 18644348,
+      "sha256": "21c9503dff873ec1143359c13ad2bd23bde563be766e3c2c257f735f8262537b",
+      "urls": [
+        "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
+        "https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk"
       ]
     }
   ],
