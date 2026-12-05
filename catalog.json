@@ -91,17 +91,17 @@
       "name": "juguotv-3.4.0.apk",
       "packageName": "com.juguo.tv",
       "versionName": "3.4.0",
-      "versionCode": 34000,
+      "versionCode": 34001,
       "minSdk": 19,
-      "size": 3840814,
-      "sha256": "bf61e0d27a6487a281f11e6079d5c0ddb550be9ec5df0afb6b73b36408254859",
+      "size": 3842214,
+      "sha256": "3fc91758de866f69309a16ad9f1947a4d994d4752698b75336ba1f9c22672c54",
       "urls": [
         "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.0/juguotv-3.4.0.apk",
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.0/juguotv-3.4.0.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.0/juguotv-3.4.0.apk",
         "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.0/juguotv-3.4.0.apk"
       ],
-      "notes": "本次升级内容：\n· 有新版本会自动提醒一次，同一个版本不再重复弹；设置里手动检查随时可用\n· 切换设备类型立即生效，选手机/平板需触屏确认，避免遥控器回不来\n· 圆点统一成橙色同心圆并与文字对齐，弹窗底部按钮留出间距\n· 绿屏降档漏判修复：只有一档非标 1080P 或宽高正好 1920 的剧不再出绿块\n· 取流遇到平台空响应不再空刷一百多次，6 次就换身份重试"
+      "notes": "本次升级内容：\n· 在线更新下载改成进度条，能看到百分比和「下载完成，正在调起安装」\n· 更新弹窗底部改成左「重新检查」右「下载安装」，去掉自动检查勾选框\n· 新版本提醒窗排版统一，第二个按钮改成「重新检查」\n· 此前 34000 的自动更新提醒、设备类型切换、绿屏/取流修复均保留"
     },
     {
       "key": "file",
