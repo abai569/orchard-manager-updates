@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 191,
-  "versionName": "1.5.5",
+  "versionCode": 192,
+  "versionName": "1.5.6",
   "minSdk": 21,
-  "tag": "manager-v1.5.5",
+  "tag": "manager-v1.5.6",
   "apk": {
-    "name": "orange-manager-1.5.5.apk",
-    "size": 18886316,
-    "sha256": "0a53b8871cde311d1c8cfa6505dbebe73e106023d467f5c3ff7997949b752bf5",
+    "name": "orange-manager-1.5.6.apk",
+    "size": 2027178,
+    "sha256": "8cf759cca84fd116760eae394a0e54044c0089f17cbde296a9fe4435104ad52f",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.5/orange-manager-1.5.5.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.6/orange-manager-1.5.6.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.6/orange-manager-1.5.6.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.6/orange-manager-1.5.6.apk"
     ]
   },
-  "notes": "# 橙龙桌面工具 1.5.5（191）\n\n- 开启守护前先把电视的 USB 调试开关重新打开一遍（TCL / 创维 / 海信等各品牌属性都试），再去连本机 ADB。以前部分电视 ADB 没开、或还记着上次授权时，点「自动开启桌面守护」弹不出授权窗。\n"
+  "notes": "## 1.5.6（构建号 192）\n\n小版本：安装包瘦身、下载可靠性，以及日志叫法统一。\n\n### 改进\n\n- **安装包从 18MB 减到约 1MB**：应用管家不再打进工具里，改成需要时在线下载。装机、传包都快很多。\n- **下载时显示走的哪条通道**：会写明当前是 Gitee、gh-proxy 还是网盘兜底，换源时跟着变，卡在哪一步一眼可见。\n- **失败提示给的文件名是对的**：以前下载失败会让你去网盘找一个清单里的名字（`ChenglongTV-…`），网盘上根本没有。现在给的是网盘上真实存的中文名。\n- **网盘兜底地址更新**：2.0.4 起网盘不再留旧名兼容，兜底改用新别名；lite 版仍用原地址。\n\n### 修复\n\n- **2.0.4 下载反复失败**：清单里的校验值没跟着重打包更新，四个源下下来的正确包全被当成坏包丢掉，最后退到网盘又找不到文件。校验值已按实际安装包修正，并加了打包后自动回填，以后不会再漏。\n- **清单没写校验值时不再全部判失败**：以前缺校验值会把每个源都判成「下载失败」；现在只按文件大小核对，并在日志里写明「未做完整性校验」。\n- **日志里的版本名统一成 G 版**：不再出现 `guard` 字样，和网盘叫法一致。\n\n### 已知问题\n\n- 应用管家改成在线下载后，在这台 TCL 电视上推送 18.6MB 的安装包会失败——本机 ADB 流式写入、sync、base64 分段、电视自取四通道全不通。这是去掉内嵌带来的代价，后续版本会重新评估。"
 }
