@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.0.2",
-      "versionCode": 291,
+      "versionName": "2.0.3",
+      "versionCode": 292,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.0.2",
-          "versionCode": 291,
-          "name": "ChenglongTV-2.0.2.apk",
-          "size": 10171990,
-          "sha256": "7b5d64ab15f48ea5e70f81d301f7aff4fe7902335c5c67cd874e5245466148b0",
+          "versionName": "2.0.3",
+          "versionCode": 292,
+          "name": "ChenglongTV-2.0.3.apk",
+          "size": 10176732,
+          "sha256": "fc548fdd5aba8fc1f5db5704463a05cf609d54f59af7b3ac08f3e5c5bc2adef8",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.0.2-G.apk",
-          "size": 10171104,
-          "sha256": "3f04f450819879ca5ccb446100e307e1e23f36a49a1a254f3b65e3f2242824c0",
+          "name": "ChenglongTV-2.0.3-G.apk",
+          "size": 10176112,
+          "sha256": "3f2edea8b0101b0a1bddd8bfb44eaaf3f4852e6b2233f2329c14c8d5cdad4093",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.2/291/ChenglongTV-2.0.2-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.3/292/ChenglongTV-2.0.3-G.apk"
           ],
-          "versionName": "2.0.2-guard",
-          "versionCode": 291,
+          "versionName": "2.0.3-guard",
+          "versionCode": 292,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -62,12 +62,12 @@
       },
       "updated": "2026-12-05",
       "notes": [
-        "普通版也能一键补齐守护授权：用量统计、通知监听、悬浮窗、自启动、安全设置一次开齐",
-        "普通版点一次「自动开启桌面守护」会尝试把自己设为系统默认桌面，不行就打开系统默认应用页",
-        "后台自动复查授权是否被系统回收，回收了悄悄写回去",
-        "修复：已有一项授权时不再卡住，缺什么补什么",
-        "修复：按钮位置提示由「点上方」改成「点下面」",
-        "守护体检显示 5 项，不再重复列无障碍",
+        "装完新版本，关于页的更新内容立刻就是新的，不用再等三小时",
+        "更新内容能上下滚动，写多少条显示多少条，不再只留 8 条",
+        "更新内容的字变大了，隔一两米也看得清",
+        "标题带上版本号，一眼知道说的是哪一版",
+        "此前：普通版也能一键补齐守护授权",
+        "此前：普通版会自动把自己设为系统默认桌面",
         "此前：视频壁纸循环不再闪，改名后老版本也能下载升级",
         "此前：锦鲤池塘、小猫钓鱼、屏保素材库等新玩法"
       ]
