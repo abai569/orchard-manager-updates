@@ -7,7 +7,7 @@
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
       "versionName": "2.0.8",
-      "versionCode": 293,
+      "versionCode": 297,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -20,8 +20,8 @@
           "versionName": "2.0.8",
           "versionCode": 297,
           "name": "ChenglongTV-2.0.8.apk",
-          "size": 10221694,
-          "sha256": "51a049122bce94e113423ac53e456977602cbe7f8a0d0488a32958ff3ddda9e0",
+          "size": 10220788,
+          "sha256": "0d6e8a2eb8e105b63b86a03eb9325dbb8035c0e1d67da12aa71769faa43ccdf3",
           "urls": [
             "https://gitee.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk",
             "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk",
@@ -32,13 +32,13 @@
         },
         "guard": {
           "name": "ChenglongTV-2.0.8-G.apk",
-          "size": 10220818,
-          "sha256": "0ffa7fe6c56177e33a6250092a1c4b191e7c4e2508c10746dcf240eee45315d1",
+          "size": 10220330,
+          "sha256": "8e70decc047817f35b1627945edbf738e94e4a210e882d4a4cf54e81750a22c4",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8-G.apk"
           ],
           "versionName": "2.0.8-guard",
           "versionCode": 297,
@@ -68,7 +68,10 @@
             "「更新桌面」并进「关于桌面」了：以前主页有两个入口，现在只留「关于桌面」。点开第一行显示当前版本，有新版时下面显示新版本号和一个「更新桌面」按钮，点它进扫码下载页。扫码页只留二维码和扫码说明，去掉了那句版本对比的啰嗦话。",
             "打赏页换成两个收款码：支付宝、微信并排，各 200dp，下面写明「支付宝支付 / 打开支付宝扫一扫」「微信支付 / 打开微信扫一扫」。原来的打赏说明保留在下面。码自带白边、底板纯白。",
             "更新桌面的二维码换了：换成裁掉白边的新图，尺寸和扫码设置页的码对齐。",
-            "控制中心打开时，壁纸不会再跟着淡出：以前在控制中心里按遥控器，小猫钓鱼/锦鲤池塘桌面的 15 秒淡出会被触发、亮一下，还会吞掉面板里那次按键。现在面板打开期间桌面不淡出、不抢按键，关掉面板后重新计时 15 秒。"
+            "控制中心打开时，壁纸不会再跟着淡出：以前在控制中心里按遥控器，小猫钓鱼/锦鲤池塘桌面的 15 秒淡出会被触发、亮一下，还会吞掉面板里那次按键。现在面板打开期间桌面不淡出、不抢按键，关掉面板后重新计时 15 秒。",
+            "「关于桌面」更新内容的遮罩收掉了：下面不再留一大片空遮罩，更新区占满面板剩余高度；每条更新完整显示，不再只露出两行。",
+            "更新内容每次进入都从最新版看起：以前第一次进来会停在 2.0.6，而且向上滚不回去；现在重新进入就从 2.0.8 开始，按上下键能一路翻到旧版本。",
+            "打赏页的收款码不再抢焦点：进到打赏页，焦点直接落在顶部返回按钮；支付宝、微信两个码只做展示，不再被选中。"
           ]
         },
         {
