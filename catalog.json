@@ -118,10 +118,10 @@
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.4.apk",
+      "name": "orange-ime-2.8.5.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.4",
-      "versionCode": 20845,
+      "versionName": "2.8.5",
+      "versionCode": 20857,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -130,15 +130,15 @@
         "x86",
         "x86_64"
       ],
-      "size": 7952225,
-      "sha256": "12c872343ddb793932329cca0c736e8b9d732b366a09986d9835e6ae417cc4fc",
+      "size": 7965001,
+      "sha256": "68fa171a13f78f360fd91e7f47f032b70c1fa7c12872a6483e774b792e28a7c4",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.4/orange-ime-2.8.4.apk"
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk"
       ],
-      "notes": "本次升级内容：\n· 截图全链路重构：投影已授权直出，未授权先静默尝试 ADB/shell，都不行才弹一次授权\n· 新增 shell 截图通道：免 root 免授权弹窗，screencap 被阉割的盒子和智能屏也能截\n· 修复「截图截到输入法自己」「弹窗后要再点一次才出图」\n· 慢设备截图预算放宽，老版 adbd 的流污染问题彻底修复（JPEG 本地直读）\n· 电视未开 ADB 时不受影响，投影授权一次后永久直出"
+      "notes": "本次升级内容：\n· 传装记录搬上电视：网页上传的 APK 在电视上直接查看、安装或删除\n· 新增初始化向导：首次安装自动进一次，逐项检查权限、一键 ADB 授权、网页访问控制\n· 首页精简为 Web 控制访问 / 初始化向导 / 传装记录三张卡\n· 传装记录安装/删除后焦点落回原行，删除带确认弹窗\n· 聚焦样式统一：功能卡高亮蓝框、右上角黄底深字，遥控器按键左右对称\n· TCL 等电视投影截图授权修复，截图更稳定"
     },
     {
       "key": "juguo",
