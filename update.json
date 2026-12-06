@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 193,
-  "versionName": "1.5.7",
+  "versionCode": 194,
+  "versionName": "1.5.8",
   "minSdk": 21,
-  "tag": "manager-v1.5.7",
+  "tag": "manager-v1.5.8",
   "apk": {
-    "name": "orange-manager-1.5.7.apk",
+    "name": "orange-manager-1.5.8.apk",
     "size": 2027178,
-    "sha256": "6f28fe80a5bf44f10738ff3d571e14840b44f0e6a73748c2dba875e1d0292b06",
+    "sha256": "f726fadc75d27428b830d1f97ad18362996c55794ea79bde0ed2989a4a14cbc2",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.7/orange-manager-1.5.7.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.7/orange-manager-1.5.7.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.7/orange-manager-1.5.7.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.8/orange-manager-1.5.8.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.8/orange-manager-1.5.8.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.8/orange-manager-1.5.8.apk"
     ]
   },
-  "notes": "## 1.5.7（构建号 193）\n\n小版本：修掉部分 TCL/雷鸟电视上「安装橙龙桌面」一直卡在传包那一步的问题。\n\n### 修复\n\n- **装桌面不再卡在「传包并安装」**：在 TCL/雷鸟（鹤6 PRO 等 Android 11 机型）上，工具传包时第一块数据比电视声明的最大包还大，电视不回应，白等 10 秒才换路，界面就一直停在那儿。现在按电视实际声明的大小分块，第一块就能正常收到确认。\n- **传包失败后不再做没用的重试**：以前二进制数据传不动时会改走一条会把数据改坏的通道再试一遍，又白等 10 秒。现在直接换下一条可靠的传包通道，日志里也会写明「二进制写入不退回 shell，交给上层换通道」。\n- **补库路径那条通道同样不再白等**：给缺库目录的老固件写文件时遇到同样情况，也直接换通道。\n\n### 已知问题\n\n- 应用管家改成在线下载后，在这台 TCL 电视上推送 18.6MB 的安装包会失败——本机 ADB 流式写入、sync、base64 分段、电视自取四通道全不通。这是去掉内嵌带来的代价，后续版本会重新评估。"
+  "notes": "## 1.5.8（构建号 194）\n\n小版本：修掉 TCL/雷鸟电视装包时弹出的「电视浏览器不提供下载」蓝框。\n\n### 修复\n\n- **装包不再弹出「无法下载」对话框**：在 TCL/雷鸟（鹤6 PRO 等 Android 11 机型）上安装时，工具最后会试一条「让电视自己下载」的兜底通道。这条通道把下载链接丢给电视上第一个能打开网页的应用，而电视浏览器并不提供下载功能，于是电视上弹出「无法下载 / 电视浏览器不提供下载功能」的蓝框，工具还要白等 90 秒才换路。现在发链接前先查清电视上由谁接收：如果是浏览器、或者压根没有能接收的应用，就直接跳过这条通道，不再弹框、不再白等。\n\n### 已知问题\n\n- 应用管家改成在线下载后，在这台 TCL 电视上推送 18.6MB 的安装包会失败——本机 ADB 流式写入、sync、base64 分段、电视自取四通道全不通。这是去掉内嵌带来的代价，后续版本会重新评估。"
 }
