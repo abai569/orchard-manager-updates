@@ -6,7 +6,7 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.0.7",
+      "versionName": "2.0.8",
       "versionCode": 293,
       "minSdk": 21,
       "abi": [
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.0.7",
-          "versionCode": 296,
-          "name": "ChenglongTV-2.0.7.apk",
-          "size": 10202616,
-          "sha256": "e5ee27cb7baf464e68a7f1f6b7b71d4993b566a4453190add681c2ff3c55c64e",
+          "versionName": "2.0.8",
+          "versionCode": 297,
+          "name": "ChenglongTV-2.0.8.apk",
+          "size": 10221694,
+          "sha256": "51a049122bce94e113423ac53e456977602cbe7f8a0d0488a32958ff3ddda9e0",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.7/296/ChenglongTV-2.0.7.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.7/296/ChenglongTV-2.0.7.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.7/296/ChenglongTV-2.0.7.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.7/296/ChenglongTV-2.0.7.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.8/297/ChenglongTV-2.0.8.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.0.7-G.apk",
-          "size": 10201812,
-          "sha256": "9543a0aadb43cd6aee9c4cd250709a1fa6d30ce84936c2dc78bf13d356c91caa",
+          "name": "ChenglongTV-2.0.8-G.apk",
+          "size": 10220818,
+          "sha256": "0ffa7fe6c56177e33a6250092a1c4b191e7c4e2508c10746dcf240eee45315d1",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.7-guard/296/ChenglongTV-2.0.7-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.7-guard/296/ChenglongTV-2.0.7-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.7-guard/296/ChenglongTV-2.0.7-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.7-guard/296/ChenglongTV-2.0.7-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.0.8-guard/297/ChenglongTV-2.0.8-G.apk"
           ],
-          "versionName": "2.0.7-guard",
-          "versionCode": 296,
+          "versionName": "2.0.8-guard",
+          "versionCode": 297,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -61,6 +61,16 @@
       },
       "updated": "2026-12-05",
       "notesHistory": [
+        {
+          "v": "2.0.8",
+          "zh": [
+            "控制中心主页重新排了：一共七行，每行两项。右上角两个是「答题解锁 / 扫码设置」，往下依次是「应用传装 / 清理加速」「桌面设置 / 壁纸屏保」「桌面宠物 / 开启守护」「应用归类 / 电视信源」「电视设置 / 屏幕亮度」「打赏支持 / 关于桌面」。文案按户主定稿逐字改过，三个分类标题（常用、个性化、系统）改成纯白。",
+            "「更新桌面」并进「关于桌面」了：以前主页有两个入口，现在只留「关于桌面」。点开第一行显示当前版本，有新版时下面显示新版本号和一个「更新桌面」按钮，点它进扫码下载页。扫码页只留二维码和扫码说明，去掉了那句版本对比的啰嗦话。",
+            "打赏页换成两个收款码：支付宝、微信并排，各 200dp，下面写明「支付宝支付 / 打开支付宝扫一扫」「微信支付 / 打开微信扫一扫」。原来的打赏说明保留在下面。码自带白边、底板纯白。",
+            "更新桌面的二维码换了：换成裁掉白边的新图，尺寸和扫码设置页的码对齐。",
+            "控制中心打开时，壁纸不会再跟着淡出：以前在控制中心里按遥控器，小猫钓鱼/锦鲤池塘桌面的 15 秒淡出会被触发、亮一下，还会吞掉面板里那次按键。现在面板打开期间桌面不淡出、不抢按键，关掉面板后重新计时 15 秒。"
+          ]
+        },
         {
           "v": "2.0.7",
           "zh": [
@@ -99,15 +109,6 @@
             "画面亮度可以调了：设置里新增「画面亮度」，80%–140%，默认 115%，遥控器左右调。只提亮池塘本身（水、鱼、植物），底栏图标和文字不受影响。夜景不提亮，夜里本来就该暗。",
             "守护页重新做了一遍状态显示：最上面一行直接告诉你「守护已生效 / 未生效」，不再是一堆绿点让人误以为已经好了；「桌面」那行会老实写「橙龙TV 还没接管」；原桌面跟当前桌面一样时不再重复显示；权限检查单独归到「权限」下面。",
             "拉不起 ADB 授权窗时有三步引导：先点自动配置；没弹窗就先打开 ADB 再重启电视；还不行就一键下载「应用管家」把它勾出来。应用管家直接下到 Download 目录，下完自动拉起安装页；安装器拉不起来时，会告诉你去「文件管理」或「媒体中心」手动装，找不到就去粉丝群置顶网盘下载、用 U 盘装。"
-          ]
-        },
-        {
-          "v": "2.0.3",
-          "zh": [
-            "装完新版本，更新内容立刻就是新的：以前更新内容要等至少三小时才会去拉，或者永远不会自己更新——刚装上的新版本，打开「关于」看到的还是上一版的说明，甚至一片空白。现在只要版本号变了，桌面第一次启动就会去拉一次，装完就能看到这一版到底改了什么。",
-            "更新内容能滚动，条数不再被砍：以前最多只显示 8 条，写多了直接丢。现在写多少条显示多少条，内容多了就在框里上下滚。用遥控器把焦点移到更新内容上，按上下键就能翻。",
-            "更新内容的字变大了：从 11 号提到 13 号，隔着一两米看也清楚。",
-            "标题带上版本号：现在显示成「2.0.3 更新内容」，一眼就知道这段说的是哪一版。版本号是从在线清单里取的，以后发新版自动跟着变。"
           ]
         }
       ]
