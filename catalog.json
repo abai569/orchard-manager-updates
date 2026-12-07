@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.0.9",
-      "versionCode": 298,
+      "versionName": "2.1.0",
+      "versionCode": 302,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.0.9",
-          "versionCode": 298,
-          "name": "ChenglongTV-2.0.9.apk",
-          "size": 10221577,
-          "sha256": "fb16d2f6ab527c483a87958bb2c05521afdc43b85c45060fba0ea9a37d4bf8d8",
+          "versionName": "2.1.0",
+          "versionCode": 302,
+          "name": "ChenglongTV-2.1.0.apk",
+          "size": 10231486,
+          "sha256": "c01ad09b0ae082606562eb3a3b868bb5d6490d5e4e38d191f829de5f7edaed7d",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.0.9-G.apk",
-          "size": 10218022,
-          "sha256": "cd86aa521716ffb760566145410f8e50d2ce20322d835209ed91233ac0cd5cd3",
+          "name": "ChenglongTV-2.1.0-G.apk",
+          "size": 10231853,
+          "sha256": "7c90828642c6e1481b4d1bbc4bfe96e3f42f9678e7c40704d4c74a6e69b33f67",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.9/298/ChenglongTV-2.0.9-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk"
           ],
-          "versionName": "2.0.9-guard",
-          "versionCode": 298,
+          "versionName": "2.1.0-guard",
+          "versionCode": 302,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -61,6 +61,17 @@
       },
       "updated": "2026-12-05",
       "notesHistory": [
+        {
+          "v": "2.1.0",
+          "zh": [
+            "「下载应用管家」改成中国移动云盘扫码下载：点开后出现二维码，用手机中国移动云盘 App 扫码确认后桌面自动下载安装；云盘走不通会自动改用备用通道。",
+            "守护页「下载应用管家」入口一直显示，不再只在体检发现问题时才出现。",
+            "云盘分享链接放到在线清单，以后换链接不用重新安装桌面。",
+            "修回桌面压暗：从小猫钓鱼、锦鲤池塘返回桌面时立刻恢复正常亮度。",
+            "锦鲤池塘在跑不动的设备上 30 秒无响应就自动切回原壁纸并提示，不再整机卡死。",
+            "修小猫钓鱼/锦鲤池塘顶行往左焦点乱跳；守护设置页灰色文字改纯白。"
+          ]
+        },
         {
           "v": "2.0.9",
           "zh": [
@@ -97,17 +108,6 @@
             "控制中心展开时右上角按钮收起：以前展开控制中心，右上角的胶囊按钮还露在面板边上。现在面板一展开它就隐藏，关掉面板再出现（只影响小猫钓鱼和锦鲤池塘壁纸，其它壁纸本来就隐藏）。",
             "守护页 G 版的桌面状态不再误导：G 版本来就不占系统默认桌面、靠无障碍守护接管 Home，但页面上写「橙龙TV 还没接管」还配黄字，看着像没配好。现在 G 版改成「G 版不占默认桌面，由守护接管 Home」并配绿字，和上面「守护已生效」一致。",
             "守护体检少一项没用的：「自启动」那行删掉了。它在大部分电视上显示「不适用」，在 TCL 上明明授权成功却误报「不适用」（固件按包名存状态、程序按 uid 读，两边对不上），留着只会让人困惑。后台的自启动授权照旧执行，只是不再显示这一行。"
-          ]
-        },
-        {
-          "v": "2.0.5",
-          "zh": [
-            "进池塘不再闪一下壁纸：刚切到锦鲤池塘时，WebView 还没画出页面会透出桌面壁纸（橙红一片，约 0.2 秒）。现在先盖一张当季的静态池塘图，画面出来后再平滑淡出。静态图按季节走，春天绿池、秋天红叶，不会先闪错季节。",
-            "小米电视按 Home 直接回橙龙TV：小米的 ROM 会忽略标准的「默认桌面」设置，按 Home 还是会回原厂桌面。现在检测到小米/红米/POCO 电视，配置守护时会自动装一个零界面的「主页替身」接管 Home，并按真实画面回读校验有没有设成默认。装不上或系统不认都只提示，不影响守护本身。",
-            "「检查更新」按钮只落在文字上：池塘素材那一行的「检查更新」以前占满整行，点空白处也会触发、焦点框大得离谱。现在按钮收缩到文字本身，聚焦时变白加粗，一眼能看到焦点在哪。",
-            "点「检查更新」有回应了：以前点下去什么提示都没有，现在立刻显示进度，查完明确告诉你是「已是最新」还是「清单读不到」。",
-            "左下角「喂鱼」的焦点框不再横跨半个屏幕：以前焦点框按外层容器算，从喂鱼一直画到「橘果TV」标题。现在只框按钮本身。",
-            "下载应用管家时显示走的哪条通道：守护页下载时会写明「正在从 gh-proxy 加速下载」，换源时也跟着变，不用再猜卡在哪。"
           ]
         }
       ]
