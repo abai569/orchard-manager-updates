@@ -1,205 +1,205 @@
-{
-  "schema": 1,
-  "updated": "2026-12-07",
-  "apps": [
-    {
-      "key": "desktop",
-      "name": "橙龙TV",
-      "packageName": "app.chenglong.tv",
-      "versionName": "2.1.0",
-      "versionCode": 302,
-      "minSdk": 21,
-      "abi": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86",
-        "x86_64"
-      ],
-      "variants": {
-        "standard": {
-          "versionName": "2.1.0",
-          "versionCode": 302,
-          "name": "ChenglongTV-2.1.0.apk",
-          "size": 10231486,
-          "sha256": "c01ad09b0ae082606562eb3a3b868bb5d6490d5e4e38d191f829de5f7edaed7d",
-          "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk"
-          ],
-          "packageName": "app.chenglong.tv"
-        },
-        "guard": {
-          "name": "ChenglongTV-2.1.0-G.apk",
-          "size": 10231853,
-          "sha256": "7c90828642c6e1481b4d1bbc4bfe96e3f42f9678e7c40704d4c74a6e69b33f67",
-          "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk"
-          ],
-          "versionName": "2.1.0-guard",
-          "versionCode": 302,
-          "packageName": "app.chenglong.tv"
-        },
-        "lite": {
-          "name": "orange-desktop-1.5.3-l.apk",
-          "size": 1042260,
-          "sha256": "b0fa75ecc9e51a38ea5d89785ce02eec912f84a9f7eaf93b90cab52d14978dce",
-          "urls": [
-            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
-            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
-            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk"
-          ],
-          "packageName": "app.chenglong.tv.lite",
-          "versionName": "1.5.3",
-          "versionCode": 232,
-          "minSdk": 14
-        }
-      },
-      "updated": "2026-12-05",
-      "notesHistory": [
-        {
-          "v": "2.1.0",
-          "zh": [
-            "「下载应用管家」改成中国移动云盘扫码下载：点开后出现二维码，用手机中国移动云盘 App 扫码确认后桌面自动下载安装；云盘走不通会自动改用备用通道。",
-            "守护页「下载应用管家」入口一直显示，不再只在体检发现问题时才出现。",
-            "云盘分享链接放到在线清单，以后换链接不用重新安装桌面。",
-            "修回桌面压暗：从小猫钓鱼、锦鲤池塘返回桌面时立刻恢复正常亮度。",
-            "锦鲤池塘在跑不动的设备上 30 秒无响应就自动切回原壁纸并提示，不再整机卡死。",
-            "修小猫钓鱼/锦鲤池塘顶行往左焦点乱跳；守护设置页灰色文字改纯白。"
-          ]
-        },
-        {
-          "v": "2.0.9",
-          "zh": [
-            "「下载应用管家」不再按了没反应：在 TCL 等没有「安装未知应用」设置页的电视上，以前点这个按钮会先去打开一个根本不存在的设置页，打不开就直接停住——包没下、安装器也没拉起来，看起来就像没反应。现在打不开设置页也会照常下载，下完自动拉起安装器。",
-            "装应用管家改走和应用传装一样的安装方式：以前只走系统安装会话一条路，在只认系统安装器的电视上可能装不上这个包。现在依次试系统安装器、老式安装、安装会话三条路，装上的机会更大；要是实在拉不起安装器，包仍留在 Download 目录，可以自己去文件管理里装。"
-          ]
-        },
-        {
-          "v": "2.0.8",
-          "zh": [
-            "控制中心主页重新排了：一共七行，每行两项。右上角两个是「答题解锁 / 扫码设置」，往下依次是「应用传装 / 清理加速」「桌面设置 / 壁纸屏保」「桌面宠物 / 开启守护」「应用归类 / 电视信源」「电视设置 / 屏幕亮度」「打赏支持 / 关于桌面」。文案按户主定稿逐字改过，三个分类标题（常用、个性化、系统）改成纯白。",
-            "「更新桌面」并进「关于桌面」了：以前主页有两个入口，现在只留「关于桌面」。点开第一行显示当前版本，有新版时下面显示新版本号和一个「更新桌面」按钮，点它进扫码下载页。扫码页只留二维码和扫码说明，去掉了那句版本对比的啰嗦话。",
-            "打赏页换成两个收款码：支付宝、微信并排，各 200dp，下面写明「支付宝支付 / 打开支付宝扫一扫」「微信支付 / 打开微信扫一扫」。原来的打赏说明保留在下面。码自带白边、底板纯白。",
-            "更新桌面的二维码换了：换成裁掉白边的新图，尺寸和扫码设置页的码对齐。",
-            "控制中心打开时，壁纸不会再跟着淡出：以前在控制中心里按遥控器，小猫钓鱼/锦鲤池塘桌面的 15 秒淡出会被触发、亮一下，还会吞掉面板里那次按键。现在面板打开期间桌面不淡出、不抢按键，关掉面板后重新计时 15 秒。",
-            "「关于桌面」更新内容的遮罩收掉了：下面不再留一大片空遮罩，更新区占满面板剩余高度；每条更新完整显示，不再只露出两行。",
-            "更新内容每次进入都从最新版看起：以前第一次进来会停在 2.0.6，而且向上滚不回去；现在重新进入就从 2.0.8 开始，按上下键能一路翻到旧版本。",
-            "打赏页的收款码不再抢焦点：进到打赏页，焦点直接落在顶部返回按钮；支付宝、微信两个码只做展示，不再被选中。"
-          ]
-        },
-        {
-          "v": "2.0.7",
-          "zh": [
-            "关于页的更新内容终于能看到了：以前它藏在「关于」页最下面，而且只有在更新检查成功、网络又好的时候才会出现；检查失败一次就一直空着。现在每次打开「关于」页都会实时去拿一次更新内容，断网时也保留上一次看到的，不会再是一片空白。",
-            "一次能看最近五个版本：从新到旧排列，每个版本单独标出版本号，自己那一版改了什么一眼看清。以前只有一个版本、而且还是好几年前的旧内容。",
-            "内容字号 12 号，版本之间分得开：每条更新 12 号字，版本之间留空行，用遥控器焦点移到内容区、按上下键就能翻。",
-            "「关于」页加了项目地址：BUG 反馈微信下面写了 GitHub 仓库地址 `github.com/abai569/chenglongtv`，想看源码、提问题、下历史版本都从这里进。"
-          ]
-        },
-        {
-          "v": "2.0.6",
-          "zh": [
-            "小猫钓鱼关声音后不再摆着音量条：以前关了声音，背景音量条还亮在那儿，焦点也会走过去。现在关声音时音量条整行收起，跟锦鲤池塘的表现一致。",
-            "控制中心展开时右上角按钮收起：以前展开控制中心，右上角的胶囊按钮还露在面板边上。现在面板一展开它就隐藏，关掉面板再出现（只影响小猫钓鱼和锦鲤池塘壁纸，其它壁纸本来就隐藏）。",
-            "守护页 G 版的桌面状态不再误导：G 版本来就不占系统默认桌面、靠无障碍守护接管 Home，但页面上写「橙龙TV 还没接管」还配黄字，看着像没配好。现在 G 版改成「G 版不占默认桌面，由守护接管 Home」并配绿字，和上面「守护已生效」一致。",
-            "守护体检少一项没用的：「自启动」那行删掉了。它在大部分电视上显示「不适用」，在 TCL 上明明授权成功却误报「不适用」（固件按包名存状态、程序按 uid 读，两边对不上），留着只会让人困惑。后台的自启动授权照旧执行，只是不再显示这一行。"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "ime",
-      "name": "orange-ime-2.8.5.apk",
-      "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.5",
-      "versionCode": 20857,
-      "minSdk": 21,
-      "action": "ENABLE_IME",
-      "abi": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86",
-        "x86_64"
-      ],
-      "size": 7965001,
-      "sha256": "68fa171a13f78f360fd91e7f47f032b70c1fa7c12872a6483e774b792e28a7c4",
-      "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk"
-      ],
-      "notes": "本次升级内容：\n· 传装记录搬上电视：网页上传的 APK 在电视上直接查看、安装或删除\n· 新增初始化向导：首次安装自动进一次，逐项检查权限、一键 ADB 授权、网页访问控制\n· 首页精简为 Web 控制访问 / 初始化向导 / 传装记录三张卡\n· 传装记录安装/删除后焦点落回原行，删除带确认弹窗\n· 聚焦样式统一：功能卡高亮蓝框、右上角黄底深字，遥控器按键左右对称\n· TCL 等电视投影截图授权修复，截图更稳定"
-    },
-    {
-      "key": "juguo",
-      "name": "juguotv-3.4.1.apk",
-      "packageName": "com.juguo.tv",
-      "versionName": "3.4.2",
-      "versionCode": 34202,
-      "minSdk": 19,
-      "size": 3882480,
-      "sha256": "596ff0e27be2becd6385761393152b5959f2fa59533f51bd35b801d815a676b5",
-      "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk"
-      ],
-      "notes": "本次升级内容：\n· 首页改成发现页：推荐/真人剧/漫剧三个频道，各自独立缓存和翻页；原首页挪到搜索后面改叫试看\n· 榜单接官方榜单，名次按列表位置连续编号，不再重复跳号\n· 首页、榜单、分类、搜索下滑到底自动加载下一页，不再点「加载更多」\n· 观看历史显示来源站名；详情页「全X集」后显示「已更完」\n· 搜索提交后显示转圈和搜索词，历史/热门/联想互不共用\n· 设置页单点开关只更新本行不闪整页；弹幕改二级面板\n· 分类收起/展开改成平滑动画，上滑自动收起筛选区\n· 修复绿屏降档漏判、取流空响应久等、播放器切集图标残留等问题\n· 修复在线升级：老电视下载完报错装不上、老用户首页不弹升级提醒、下载完拉不起系统安装器（授权后自动续装）\n· 电视端设置页选项高度恢复到原来的尺寸\n· 修复装测试包后收不到正式版升级提醒、设置页在线更新红点不亮（改用构建号判断）\n· 修复首次启动没选设备类型的机器不检查更新（延后重试一次）\n· 有新版本时顶栏「设置」入口也显示红点（电视端文字后、手机端图标右上角）"
-    },
-    {
-      "key": "file",
-      "name": "小白文件管理器",
-      "packageName": "com.xiaobaifile.tv",
-      "versionName": "2.8.0",
-      "versionCode": 45,
-      "minSdk": 14,
-      "size": 6031844,
-      "sha256": "443e088719041cc8938d05338f9f96fc06740444499e3c5abe449981022edf37",
-      "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
-        "https://chfs.abai.eu.org/xbwjglq.apk"
-      ]
-    },
-    {
-      "key": "appmanager",
-      "name": "应用管家",
-      "packageName": "com.yunpan.appmanage",
-      "versionName": "1.9.3",
-      "versionCode": 1933,
-      "minSdk": 17,
-      "size": 18644348,
-      "sha256": "21c9503dff873ec1143359c13ad2bd23bde563be766e3c2c257f735f8262537b",
-      "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
-        "https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk"
-      ]
-    }
-  ],
-  "pond": {
-    "key": "pond",
-    "versionName": "1.2.9",
-    "name": "MoYu-1.2.9-Web.zip",
-    "size": 9026325,
-    "sha256": "3fb07e4df79b2c3391d96b397d64dfe25a7cd813eac2e93eb2e33bd04a2aceb4",
-    "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
-      "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip"
-    ]
-  },
-  "managerShare": {
-    "linkID": "2zwSfi4d0Nsnv",
-    "passwd": "6wux"
-  }
-}
+{
+  "schema": 1,
+  "updated": "2026-12-07",
+  "apps": [
+    {
+      "key": "desktop",
+      "name": "橙龙TV",
+      "packageName": "app.chenglong.tv",
+      "versionName": "2.1.0",
+      "versionCode": 302,
+      "minSdk": 21,
+      "abi": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "variants": {
+        "standard": {
+          "versionName": "2.1.0",
+          "versionCode": 302,
+          "name": "ChenglongTV-2.1.0.apk",
+          "size": 10231486,
+          "sha256": "c01ad09b0ae082606562eb3a3b868bb5d6490d5e4e38d191f829de5f7edaed7d",
+          "urls": [
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0.apk"
+          ],
+          "packageName": "app.chenglong.tv"
+        },
+        "guard": {
+          "name": "ChenglongTV-2.1.0-G.apk",
+          "size": 10231853,
+          "sha256": "7c90828642c6e1481b4d1bbc4bfe96e3f42f9678e7c40704d4c74a6e69b33f67",
+          "urls": [
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.0/302/ChenglongTV-2.1.0-G.apk"
+          ],
+          "versionName": "2.1.0-guard",
+          "versionCode": 302,
+          "packageName": "app.chenglong.tv"
+        },
+        "lite": {
+          "name": "orange-desktop-1.5.3-l.apk",
+          "size": 1042260,
+          "sha256": "b0fa75ecc9e51a38ea5d89785ce02eec912f84a9f7eaf93b90cab52d14978dce",
+          "urls": [
+            "https://gitee.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
+            "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk",
+            "https://github.com/abai569/orchard-manager-updates/releases/download/1.5.3/232/orange-desktop-1.5.3-l.apk"
+          ],
+          "packageName": "app.chenglong.tv.lite",
+          "versionName": "1.5.3",
+          "versionCode": 232,
+          "minSdk": 14
+        }
+      },
+      "updated": "2026-12-05",
+      "notesHistory": [
+        {
+          "v": "2.1.0",
+          "zh": [
+            "「下载应用管家」改成中国移动云盘扫码下载：点开后出现二维码，用手机中国移动云盘 App 扫码确认后桌面自动下载安装；云盘走不通会自动改用备用通道。",
+            "守护页「下载应用管家」入口一直显示，不再只在体检发现问题时才出现。",
+            "云盘分享链接放到在线清单，以后换链接不用重新安装桌面。",
+            "修回桌面压暗：从小猫钓鱼、锦鲤池塘返回桌面时立刻恢复正常亮度。",
+            "锦鲤池塘在跑不动的设备上 30 秒无响应就自动切回原壁纸并提示，不再整机卡死。",
+            "修小猫钓鱼/锦鲤池塘顶行往左焦点乱跳；守护设置页灰色文字改纯白。"
+          ]
+        },
+        {
+          "v": "2.0.9",
+          "zh": [
+            "「下载应用管家」不再按了没反应：在 TCL 等没有「安装未知应用」设置页的电视上，以前点这个按钮会先去打开一个根本不存在的设置页，打不开就直接停住——包没下、安装器也没拉起来，看起来就像没反应。现在打不开设置页也会照常下载，下完自动拉起安装器。",
+            "装应用管家改走和应用传装一样的安装方式：以前只走系统安装会话一条路，在只认系统安装器的电视上可能装不上这个包。现在依次试系统安装器、老式安装、安装会话三条路，装上的机会更大；要是实在拉不起安装器，包仍留在 Download 目录，可以自己去文件管理里装。"
+          ]
+        },
+        {
+          "v": "2.0.8",
+          "zh": [
+            "控制中心主页重新排了：一共七行，每行两项。右上角两个是「答题解锁 / 扫码设置」，往下依次是「应用传装 / 清理加速」「桌面设置 / 壁纸屏保」「桌面宠物 / 开启守护」「应用归类 / 电视信源」「电视设置 / 屏幕亮度」「打赏支持 / 关于桌面」。文案按户主定稿逐字改过，三个分类标题（常用、个性化、系统）改成纯白。",
+            "「更新桌面」并进「关于桌面」了：以前主页有两个入口，现在只留「关于桌面」。点开第一行显示当前版本，有新版时下面显示新版本号和一个「更新桌面」按钮，点它进扫码下载页。扫码页只留二维码和扫码说明，去掉了那句版本对比的啰嗦话。",
+            "打赏页换成两个收款码：支付宝、微信并排，各 200dp，下面写明「支付宝支付 / 打开支付宝扫一扫」「微信支付 / 打开微信扫一扫」。原来的打赏说明保留在下面。码自带白边、底板纯白。",
+            "更新桌面的二维码换了：换成裁掉白边的新图，尺寸和扫码设置页的码对齐。",
+            "控制中心打开时，壁纸不会再跟着淡出：以前在控制中心里按遥控器，小猫钓鱼/锦鲤池塘桌面的 15 秒淡出会被触发、亮一下，还会吞掉面板里那次按键。现在面板打开期间桌面不淡出、不抢按键，关掉面板后重新计时 15 秒。",
+            "「关于桌面」更新内容的遮罩收掉了：下面不再留一大片空遮罩，更新区占满面板剩余高度；每条更新完整显示，不再只露出两行。",
+            "更新内容每次进入都从最新版看起：以前第一次进来会停在 2.0.6，而且向上滚不回去；现在重新进入就从 2.0.8 开始，按上下键能一路翻到旧版本。",
+            "打赏页的收款码不再抢焦点：进到打赏页，焦点直接落在顶部返回按钮；支付宝、微信两个码只做展示，不再被选中。"
+          ]
+        },
+        {
+          "v": "2.0.7",
+          "zh": [
+            "关于页的更新内容终于能看到了：以前它藏在「关于」页最下面，而且只有在更新检查成功、网络又好的时候才会出现；检查失败一次就一直空着。现在每次打开「关于」页都会实时去拿一次更新内容，断网时也保留上一次看到的，不会再是一片空白。",
+            "一次能看最近五个版本：从新到旧排列，每个版本单独标出版本号，自己那一版改了什么一眼看清。以前只有一个版本、而且还是好几年前的旧内容。",
+            "内容字号 12 号，版本之间分得开：每条更新 12 号字，版本之间留空行，用遥控器焦点移到内容区、按上下键就能翻。",
+            "「关于」页加了项目地址：BUG 反馈微信下面写了 GitHub 仓库地址 `github.com/abai569/chenglongtv`，想看源码、提问题、下历史版本都从这里进。"
+          ]
+        },
+        {
+          "v": "2.0.6",
+          "zh": [
+            "小猫钓鱼关声音后不再摆着音量条：以前关了声音，背景音量条还亮在那儿，焦点也会走过去。现在关声音时音量条整行收起，跟锦鲤池塘的表现一致。",
+            "控制中心展开时右上角按钮收起：以前展开控制中心，右上角的胶囊按钮还露在面板边上。现在面板一展开它就隐藏，关掉面板再出现（只影响小猫钓鱼和锦鲤池塘壁纸，其它壁纸本来就隐藏）。",
+            "守护页 G 版的桌面状态不再误导：G 版本来就不占系统默认桌面、靠无障碍守护接管 Home，但页面上写「橙龙TV 还没接管」还配黄字，看着像没配好。现在 G 版改成「G 版不占默认桌面，由守护接管 Home」并配绿字，和上面「守护已生效」一致。",
+            "守护体检少一项没用的：「自启动」那行删掉了。它在大部分电视上显示「不适用」，在 TCL 上明明授权成功却误报「不适用」（固件按包名存状态、程序按 uid 读，两边对不上），留着只会让人困惑。后台的自启动授权照旧执行，只是不再显示这一行。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ime",
+      "name": "orange-ime-2.8.5.apk",
+      "packageName": "com.android.tvremoteime",
+      "versionName": "2.8.5",
+      "versionCode": 20857,
+      "minSdk": 21,
+      "action": "ENABLE_IME",
+      "abi": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "size": 7965001,
+      "sha256": "68fa171a13f78f360fd91e7f47f032b70c1fa7c12872a6483e774b792e28a7c4",
+      "urls": [
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk"
+      ],
+      "notes": "本次升级内容：\n· 传装记录搬上电视：网页上传的 APK 在电视上直接查看、安装或删除\n· 新增初始化向导：首次安装自动进一次，逐项检查权限、一键 ADB 授权、网页访问控制\n· 首页精简为 Web 控制访问 / 初始化向导 / 传装记录三张卡\n· 传装记录安装/删除后焦点落回原行，删除带确认弹窗\n· 聚焦样式统一：功能卡高亮蓝框、右上角黄底深字，遥控器按键左右对称\n· TCL 等电视投影截图授权修复，截图更稳定"
+    },
+    {
+      "key": "juguo",
+      "name": "juguotv-3.4.2.apk",
+      "packageName": "com.juguo.tv",
+      "versionName": "3.4.2",
+      "versionCode": 34211,
+      "minSdk": 19,
+      "size": 3886808,
+      "sha256": "3fab001fadc14f5ccd9e3b3696d2e6b8d79d21e2a4b5702e9209dd5ae885fc38",
+      "urls": [
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk"
+      ],
+      "notes": "本次升级内容：\n· 海报圆角统一到视图层，图片和浅灰占位底一起裁圆角（电视 10dp / 手机 6dp），修复部分页面方角\n· 详情页和观看历史的横版封面改为铺满裁切，不再上下留黑边\n· 手机观看历史改成一排三个竖版卡片，批量删除、全选和长按菜单保留\n· 搜索页去掉「遥控器搜索」标题，新增「先选择下面的站源再搜索」提示，页面文字统一纯白\n· 顶栏导航字号调大，所有弹窗标题统一纯白"
+    },
+    {
+      "key": "file",
+      "name": "小白文件管理器",
+      "packageName": "com.xiaobaifile.tv",
+      "versionName": "2.8.0",
+      "versionCode": 45,
+      "minSdk": 14,
+      "size": 6031844,
+      "sha256": "443e088719041cc8938d05338f9f96fc06740444499e3c5abe449981022edf37",
+      "urls": [
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/file-2.8.0/orange-file-2.8.0.apk",
+        "https://chfs.abai.eu.org/xbwjglq.apk"
+      ]
+    },
+    {
+      "key": "appmanager",
+      "name": "应用管家",
+      "packageName": "com.yunpan.appmanage",
+      "versionName": "1.9.3",
+      "versionCode": 1933,
+      "minSdk": 17,
+      "size": 18644348,
+      "sha256": "21c9503dff873ec1143359c13ad2bd23bde563be766e3c2c257f735f8262537b",
+      "urls": [
+        "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk",
+        "https://github.com/abai569/chenglongtv/releases/download/appmanager-1.9.3/AppManager-1.9.3.apk"
+      ]
+    }
+  ],
+  "pond": {
+    "key": "pond",
+    "versionName": "1.2.9",
+    "name": "MoYu-1.2.9-Web.zip",
+    "size": 9026325,
+    "sha256": "3fb07e4df79b2c3391d96b397d64dfe25a7cd813eac2e93eb2e33bd04a2aceb4",
+    "urls": [
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/pond-1.2.9/MoYu-1.2.9-Web.zip"
+    ]
+  },
+  "managerShare": {
+    "linkID": "2zwSfi4d0Nsnv",
+    "passwd": "6wux"
+  }
+}
