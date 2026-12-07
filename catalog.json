@@ -138,20 +138,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.4.2.apk",
+      "name": "juguotv-3.4.2.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.4.2",
-      "versionCode": 34213,
+      "versionName": "3.4.2.1",
+      "versionCode": 34214,
       "minSdk": 19,
-      "size": 3888141,
-      "sha256": "f92c0313b14a32d109de5a6b5a364cf2a8794bd3e786be6763bd2372ce801749",
+      "size": 3888348,
+      "sha256": "ab0564679c2940e9f110be58ed5146deab389070d7f76f97ba6456b307d8c5c8",
       "urls": [
         "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
         "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk"
       ],
-      "notes": "本次升级内容：\n· 修复上一版（34212）安装后打开即闪退，标准版和 Pro 版均可正常打开\n· 电视首页加载更快：首屏补量从 18 部降到 12 部、最多 2 轮，首包先出图，后台补齐\n· 电视首页增加启动缓存，先显示上次内容再静默刷新；发现页独立短超时，卡住快速失败\n· 电视观看历史删除不再弹确认框，选择后直接删除\n· 修复手机端在线更新下载完成后拉安装器闪退"
+      "notes": "本次升级内容：\n· 修复电视端部分剧集只能取到单档 1080P、被迫软解导致的卡顿：会重新取流争取补回可硬解的 720P\n· 补不到的单档缓存只保留 2 分钟，过期后自动重试，不再长时间卡在软解\n· 电视播放器按遥控器下键弹出的控制栏，停手 2.5 秒后自动收起，操作期间按键会顺延"
     },
     {
       "key": "file",
