@@ -7,7 +7,7 @@
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
       "versionName": "2.1.1",
-      "versionCode": 303,
+      "versionCode": 304,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -18,30 +18,30 @@
       "variants": {
         "standard": {
           "versionName": "2.1.1",
-          "versionCode": 303,
+          "versionCode": 304,
           "name": "ChenglongTV-2.1.1.apk",
-          "size": 10234580,
-          "sha256": "2f1874c8bd431d8648defcc0e87d7787398064f888e7a941fa5040e291fdf051",
+          "size": 10234487,
+          "sha256": "aa50e303e688e3d42d434ed025bd0ff362b89bc0ae847697cd0db6c4b918bdc8",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
           "name": "ChenglongTV-2.1.1-G.apk",
-          "size": 10229608,
-          "sha256": "1404c7aa22035793db5ff6bcd34c7931ee667092e4cd028c9a021267834e7539",
+          "size": 10233527,
+          "sha256": "689fde9ddfad8bcffa9a0a3a4871da5293701c0e07bf347a3c27d4c701faa520",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.1/303/ChenglongTV-2.1.1-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.1/304/ChenglongTV-2.1.1-G.apk"
           ],
           "versionName": "2.1.1-guard",
-          "versionCode": 303,
+          "versionCode": 304,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -71,7 +71,8 @@
             "横幅/方格图标样式切换加淡出淡入过渡，不再卡一下。",
             "小猫钓鱼、锦鲤池塘打盹从 15 秒缩短到 10 秒。",
             "修上传中文名视频后壁纸库里显示乱码的问题。",
-            "移除视频壁纸「播放方式」选项（静止时/一直）——它实际不起作用，选哪个都一直播放。"
+            "移除视频壁纸「播放方式」选项（静止时/一直）——它实际不起作用，选哪个都一直播放。",
+            "控制中心「关于桌面」恢复升级提示：有新版本时按钮后面显示橙色圆点。"
           ]
         },
         {
