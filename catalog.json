@@ -143,19 +143,20 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.5.0.2.apk",
+      "name": "juguotv-3.4.3.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.5.0.2",
-      "versionCode": 35021,
+      "versionName": "3.4.3",
+      "versionCode": 34301,
       "minSdk": 19,
-      "size": 3991240,
-      "sha256": "7b38ad0ac0f59d33c6ab9ee3d7714c36e311403dabe2f789a92afc65b3f3ece0",
+      "size": 3888521,
+      "sha256": "46c3ca96e327492c3c26c75143fc9e1e4f73d18ba33d999fea13ee15d96bd9bb",
       "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk"
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk"
       ],
-      "notes": "设备互联双版本隔离：标准版电视只配标准版手机、Pro 电视只配 Pro 手机，避免观看历史与站点数据串台；修复设备互联弹窗顶部留白。"
+      "notes": "本次升级内容：\n· 修复单档 1080P 从内存缓存命中、解码器解不了却仍不重新取流的问题：单档画质超过 720P 且设备解不了时自动重取一次，争取补回可硬解的 720P，重取失败仍用原档正常播放\n· 补不到的单档缓存只保留 2 分钟，过期后自动重试，不再长时间卡在软解\n· 电视播放器按遥控器下键弹出的控制栏，停手 2.5 秒后自动收起"
     },
     {
       "key": "file",
