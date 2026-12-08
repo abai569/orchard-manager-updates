@@ -143,19 +143,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.5.0.1.apk",
+      "name": "juguotv-3.5.0.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.5.0.1",
-      "versionCode": 35020,
+      "versionName": "3.5.0.2",
+      "versionCode": 35021,
       "minSdk": 19,
-      "size": 3991349,
-      "sha256": "a4113d01cf9709bb4b7476ac6d8f1605388ce9e7d283acea947e2dc8f95e692e",
+      "size": 3991240,
+      "sha256": "7b38ad0ac0f59d33c6ab9ee3d7714c36e311403dabe2f789a92afc65b3f3ece0",
       "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk"
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk"
       ],
-      "notes": "设备互联：mDNS 自动发现配对、手机遥控、手机解密转码解决 VVC 绿屏、局域网同步；电视端弹窗全部自绘统一样式。"
+      "notes": "设备互联双版本隔离：标准版电视只配标准版手机、Pro 电视只配 Pro 手机，避免观看历史与站点数据串台；修复设备互联弹窗顶部留白。"
     },
     {
       "key": "file",
