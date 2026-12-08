@@ -114,10 +114,10 @@
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.5.apk",
+      "name": "orange-ime-2.8.7.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.5",
-      "versionCode": 20857,
+      "versionName": "2.8.7",
+      "versionCode": 20861,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -126,32 +126,32 @@
         "x86",
         "x86_64"
       ],
-      "size": 7965001,
-      "sha256": "68fa171a13f78f360fd91e7f47f032b70c1fa7c12872a6483e774b792e28a7c4",
+      "size": 7964363,
+      "sha256": "871f3b64309cfd535ce52f7c11f297bb61578858d777184645de99623fccaf5a",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.5/orange-ime-2.8.5.apk"
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.7/orange-ime-2.8.7.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.7/orange-ime-2.8.7.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.7/orange-ime-2.8.7.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.7/orange-ime-2.8.7.apk"
       ],
-      "notes": "本次升级内容：\n· 传装记录搬上电视：网页上传的 APK 在电视上直接查看、安装或删除\n· 新增初始化向导：首次安装自动进一次，逐项检查权限、一键 ADB 授权、网页访问控制\n· 首页精简为 Web 控制访问 / 初始化向导 / 传装记录三张卡\n· 传装记录安装/删除后焦点落回原行，删除带确认弹窗\n· 聚焦样式统一：功能卡高亮蓝框、右上角黄底深字，遥控器按键左右对称\n· TCL 等电视投影截图授权修复，截图更稳定"
+      "notes": "本次升级内容：\n· 传装页「已接收文件」标题行新增「删除全部」按钮，带确认弹窗\n· 网页端与电视端传装列表实时同步：一端增删，另一端约2秒自动刷新\n· 截屏面板新增「复制」按钮，可把截图复制到手机剪贴板"
     },
-    {
-      "key": "juguo",
-      "name": "juguotv-3.4.3.apk",
-      "packageName": "com.juguo.tv",
-      "versionName": "3.4.3",
-      "versionCode": 34301,
-      "minSdk": 19,
-      "size": 3888521,
-      "sha256": "46c3ca96e327492c3c26c75143fc9e1e4f73d18ba33d999fea13ee15d96bd9bb",
-      "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk"
-      ],
-      "notes": "本次升级内容：\n· 修复单档 1080P 从内存缓存命中、解码器解不了却仍不重新取流的问题：单档画质超过 720P 且设备解不了时自动重取一次，争取补回可硬解的 720P，重取失败仍用原档正常播放\n· 补不到的单档缓存只保留 2 分钟，过期后自动重试，不再长时间卡在软解\n· 电视播放器按遥控器下键弹出的控制栏，停手 2.5 秒后自动收起"
+    {
+      "key": "juguo",
+      "name": "juguotv-3.4.3.apk",
+      "packageName": "com.juguo.tv",
+      "versionName": "3.4.3",
+      "versionCode": 34301,
+      "minSdk": 19,
+      "size": 3888521,
+      "sha256": "46c3ca96e327492c3c26c75143fc9e1e4f73d18ba33d999fea13ee15d96bd9bb",
+      "urls": [
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2.1/juguotv-3.4.2.1.apk"
+      ],
+      "notes": "本次升级内容：\n· 修复单档 1080P 从内存缓存命中、解码器解不了却仍不重新取流的问题：单档画质超过 720P 且设备解不了时自动重取一次，争取补回可硬解的 720P，重取失败仍用原档正常播放\n· 补不到的单档缓存只保留 2 分钟，过期后自动重试，不再长时间卡在软解\n· 电视播放器按遥控器下键弹出的控制栏，停手 2.5 秒后自动收起"
     },
     {
       "key": "file",
