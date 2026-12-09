@@ -131,8 +131,8 @@
         "x86",
         "x86_64"
       ],
-      "size": 7964583,
-      "sha256": "93301c45d0675e9cfb56f35d4d6c86caa94b6c116f750414c78324b876f038a3",
+      "size": 7964736,
+      "sha256": "3f80d926af3aec656e2557731a8d7850a7cc30a1fd2831708d87dcb99746e11d",
       "urls": [
         "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
         "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
