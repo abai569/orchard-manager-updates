@@ -119,10 +119,10 @@
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.8.apk",
+      "name": "orange-ime-2.8.9.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.8",
-      "versionCode": 20862,
+      "versionName": "2.8.9",
+      "versionCode": 20863,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -131,15 +131,15 @@
         "x86",
         "x86_64"
       ],
-      "size": 7964575,
-      "sha256": "984512a8b7767f48aef1bfca22a0b2bb2d6ccc2dfc69d833ceed2f79ba732c4d",
+      "size": 7964583,
+      "sha256": "93301c45d0675e9cfb56f35d4d6c86caa94b6c116f750414c78324b876f038a3",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.8/orange-ime-2.8.8.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.8/orange-ime-2.8.8.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.8/orange-ime-2.8.8.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.8/orange-ime-2.8.8.apk"
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk"
       ],
-      "notes": "本次升级内容：\n· 安装器修复：优先用安装专用 ACTION_INSTALL_PACKAGE，解决 TCL 等电视弹「用 My Music / WPS 打开」选择器而不弹安装器的问题\n· 前台安装、后台悬浮窗豁免、通知跳板三条路径统一修复"
+      "notes": "本次升级内容：\n· 遥控面板重构：左右各 2 键对称，＋/－ 移到圆盘下方三等分点，键盘整体上移\n· 输入与剪贴板两排按钮宽度对齐；「复制到手机」简化为「复制」\n· 状态带去掉版本号；「点击升级」链接改为 139 网盘"
     },
     {
       "key": "juguo",
