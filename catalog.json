@@ -151,9 +151,9 @@
       "size": 4019671,
       "sha256": "1fa0a3524164cbf535e90ceb9e3cba15a4b21ca5b0d97133e5056bfb7567b8c5",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.3/juguotv-3.4.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0/juguotv-3.5.0.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0/juguotv-3.5.0.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0/juguotv-3.5.0.apk"
       ],
       "notes": "· 设备互联：手机与电视自动发现、手动点选配对（标准版/Pro 版隔离），配对列表区分在线/离线，连接状态全程可见\n· 手机遥控电视播放暂停、上下集、选集、进度、清晰度、倍速、解码；手机解密转码可把会绿屏的片源转成 H264\n· 小屏播放与后台听剧：画中画小窗有播放暂停/上下集，后台听剧通知带 5 键，回前台继续听不黑屏\n· 画中画：播放键随状态切换、无黑边；修复暂停后切小窗大按钮残留、展开回全屏按钮不消失\n· 观看历史：修复删除后自动同步复活；手机历史页与电视端对齐（批量删除/登录入口/共 N 条提示）\n· 手机预约页与电视端对齐；短信登录按果映 TV 实测可用版本修复；自动更新与取流稳定性改进"
     },
