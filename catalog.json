@@ -143,19 +143,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.5.1.apk",
+      "name": "juguotv-3.5.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.5.1",
-      "versionCode": 35102,
+      "versionName": "3.5.2",
+      "versionCode": 35200,
       "minSdk": 19,
-      "size": 4019006,
-      "sha256": "93ebffd9263504d0d20ede1701e51c1e3b66680f3dfce1a3b996c52be6f5c572",
+      "size": 4026655,
+      "sha256": "82c4f86cdf0b0f4a68491de17a24a45319dc456dce1c06cb978b129004a419b9",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.1/juguotv-3.5.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.1/juguotv-3.5.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.1/juguotv-3.5.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.2/juguotv-3.5.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.2/juguotv-3.5.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.2/juguotv-3.5.2.apk"
       ],
-      "notes": "· 更新弹窗统一：自动提醒与设置页「在线更新」合并为同一套，内容一致\n· 电视端：升级说明限高可滚动；「重新检查 / 下载安装」移到标题行右侧；修复 TCL 上焦点丢失与标题重复两行\n· 手机端：两个弹窗合并为同一套，底部按钮位置不变；UC 网盘更换为中国移动云盘，夸克网盘保留\n· 在线更新下载源去掉 Gitee 直链，只留 3 个 GitHub 源；含 3.5.0 全部内容（设备互联/小屏/听剧/历史/登录等）"
+      "notes": "· 搜索修复与提速：签名搜索切 V5Signer 新体系（74332），修复红果/果映搜索失效；联想候选直出卡片，搜索耗时约减半；站源顺序统一、历史/热门/联想互不共用· 取流链级成功记忆 + 详情页预取「续播当前集+后2集」，换集/冷启动优先成功链，手机端与电视端行为一致· 稳定性：修复播放器闪退、切后台被媒体键唤起、设备互联通知误进盒子 UI；新增身份诊断导出/导入（默认无感）· UI：发现页/榜单连续加载不回顶、焦点态统一、预约页按钮自适应、手机选集一行 8 集及设置页开关不闪整页；含 3.5.1 全部内容（更新弹窗统一、中国移动云盘等）"
     },
     {
       "key": "file",
