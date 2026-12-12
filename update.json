@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 197,
-  "versionName": "1.6.1",
+  "versionCode": 198,
+  "versionName": "1.6.2",
   "minSdk": 21,
-  "tag": "manager-v1.6.1",
+  "tag": "manager-v1.6.2",
   "apk": {
-    "name": "orange-manager-1.6.1.apk",
+    "name": "orange-manager-1.6.2.apk",
     "size": 2129724,
-    "sha256": "3298152c61aa24779f0f02ed08e296726d122799784e4c97f55cd70601201d9f",
+    "sha256": "d1eab00b1e6c3654a417bfb2d909932a48d5835abff6671615d4e5020a6b161e",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.2/orange-manager-1.6.2.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.2/orange-manager-1.6.2.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.2/orange-manager-1.6.2.apk"
     ]
   },
-  "notes": "## 1.6.1（构建号 197）小版本：连接更稳、更快，界面日志不再刷屏。\n\n### 改进\n\n- **连接不再莫名掉线**：电视的 ADB 服务会清理长时间没数据的会话，以前连上后几十秒就全命令超时、断连。现在空闲时发轻量心跳保住会话，切到后台也不会断。\n- **连接更快**：连上后只做最少探测（2 条命令），机型识别、自启核验、传输探测等重步骤挪到真正用到它的页面再做；不会一连上就连发十几条命令把电视拖慢。\n- **命令不再互相抢通道**：多条命令并发时会串话（读到别的命令的结果、随机超时）。现在命令串行执行，稳定得多。\n- **日志清爽**：握手细节、耗时统计、逐条命令过程不再刷在界面上；失败和成功照常显示，完整排障证据仍可从「设备诊断包」导出。"
+  "notes": "## 1.6.2（构建号 198）小版本：进任何页面都不再自动连电视。\n\n### 改进\n\n- **只有真正操作时才连接**：以前点开「安装橙龙桌面」「电视原生系统管理」「电视应用卸载」等页面就会自动连电视。现在进页面只看本地内容，点页面里的实际操作按钮（安装、卸载、扫描、工具）才连接。"
 }
