@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 195,
-  "versionName": "1.5.9",
+  "versionCode": 196,
+  "versionName": "1.6.0",
   "minSdk": 21,
-  "tag": "manager-v1.5.9",
+  "tag": "manager-v1.6.0",
   "apk": {
-    "name": "orange-manager-1.5.9.apk",
-    "size": 2031274,
-    "sha256": "feb5a7c5668a92b6086b7dd02334a9863e6a7154cd741fcb02aa8741202b8118",
+    "name": "orange-manager-1.6.0.apk",
+    "size": 2129724,
+    "sha256": "3680121cdde57c5fc2756650b54a8c0279468f9d4f1cc1ecd91cae77a8835bdc",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.9/orange-manager-1.5.9.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.9/orange-manager-1.5.9.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.5.9/orange-manager-1.5.9.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk"
     ]
   },
-  "notes": "## 1.5.9（构建号 195）\n\n小版本：修掉大部分电视上「拉不起安装器、显示未安装」的问题。\n\n### 改进\n\n- **装不上时会自动先装橙龙输入法当桥**：以前标准版、G 版都装不上时，工具会试着让电视弹系统安装器让你手动点，但多数电视（Android 7 以上）不接受手机直接发过去的 `file://` 地址，屏幕上什么都不会出现。现在如果电视上没装橙龙输入法，工具会自动下载并装上它、设为默认输入法，再由它把安装包用电视自己的方式交给系统安装器，安装窗就能正常弹出来。**这会把电视的默认输入法临时改成橙龙输入法**，装完可以在电视设置里改回去；如果电视连输入法都装不上，还是会退回原来的「用 U 盘装」提示。\n\n### 修复\n\n- **已装软件不再显示「未安装」**：电视待机断线时，系列软件列表里的应用管家、橘果TV、输入法等会全部错显示成「未安装」。现在读不到版本会再确认一次包在不在，装着就显示「已安装」。\n- **桌面卡片显示更准**：卡片标题统一叫「橙龙桌面」，下面按实际装的显示「已安装普通版 X」「已安装G版 X」或「未安装」，不再把普通版版本误显示成 G 版。"
+  "notes": "## 1.6.0（构建号 196）大改版：不用先连电视就能用所有功能；新增遥控、应用卸载；连接更快。\n\n### 新增\n\n- **电视遥控**：连接卡片右上角「遥控」，直接给电视注入按键（方向/确定/返回/主页/音量/电源），不用 `adb shell input`，响应更快。原来的「配对」入口移到了 ADB 教程里。\n- **电视应用卸载**：首页新增入口，按电视品牌/型号从内置机型库查出预装应用的真实用途，分「建议删除 / 锁定 / 保护」三级；勾选后可批量卸载，随时能在「电视原生系统管理」里装回。\n\n### 改进\n\n- **不连电视也能进所有页面**：以前必须先连接才能点开下面的功能。现在直接进页面，点具体操作才连接——输入框有 IP 就用它连，没 IP 就自动查找让你选，连上后自动接着做刚才那件事。\n- **连接更快**：精简连接阶段的探测（原来同一条 `pm list packages` 跑三遍、默认桌面查五条变体），TCL 等固件不再白等好几秒；重连失败不再刷一屏重复提示。\n- **恢复原生系统并进「电视原生系统管理」**：首页少一项，入口挪到这个页面的工具列表里。\n- **TCL 安装解锁**：部分 TCL/雷鸟固件装不上时，临时放开安装策略再装，装完自动恢复，不去就不动。\n\n### 修复\n\n- **主页替身只按电视品牌判断，不再看操作用的手机**：以前用小米/红米手机连 TCL 等其它品牌电视升级桌面时，工具会把手机品牌当成分辨依据，误给电视装上主页替身（`com.ts.launcher`），可能造成桌面异常。现在只读被连接电视的品牌和型号：只有小米电视/小米盒子才装替身，其它品牌不装。已装替身的不受影响，需要移除时在工具里手动移除。"
 }
