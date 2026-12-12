@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 196,
-  "versionName": "1.6.0",
+  "versionCode": 197,
+  "versionName": "1.6.1",
   "minSdk": 21,
-  "tag": "manager-v1.6.0",
+  "tag": "manager-v1.6.1",
   "apk": {
-    "name": "orange-manager-1.6.0.apk",
+    "name": "orange-manager-1.6.1.apk",
     "size": 2129724,
-    "sha256": "3680121cdde57c5fc2756650b54a8c0279468f9d4f1cc1ecd91cae77a8835bdc",
+    "sha256": "3298152c61aa24779f0f02ed08e296726d122799784e4c97f55cd70601201d9f",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.0/orange-manager-1.6.0.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.1/orange-manager-1.6.1.apk"
     ]
   },
-  "notes": "## 1.6.0（构建号 196）大改版：不用先连电视就能用所有功能；新增遥控、应用卸载；连接更快。\n\n### 新增\n\n- **电视遥控**：连接卡片右上角「遥控」，直接给电视注入按键（方向/确定/返回/主页/音量/电源），不用 `adb shell input`，响应更快。原来的「配对」入口移到了 ADB 教程里。\n- **电视应用卸载**：首页新增入口，按电视品牌/型号从内置机型库查出预装应用的真实用途，分「建议删除 / 锁定 / 保护」三级；勾选后可批量卸载，随时能在「电视原生系统管理」里装回。\n\n### 改进\n\n- **不连电视也能进所有页面**：以前必须先连接才能点开下面的功能。现在直接进页面，点具体操作才连接——输入框有 IP 就用它连，没 IP 就自动查找让你选，连上后自动接着做刚才那件事。\n- **连接更快**：精简连接阶段的探测（原来同一条 `pm list packages` 跑三遍、默认桌面查五条变体），TCL 等固件不再白等好几秒；重连失败不再刷一屏重复提示。\n- **恢复原生系统并进「电视原生系统管理」**：首页少一项，入口挪到这个页面的工具列表里。\n- **TCL 安装解锁**：部分 TCL/雷鸟固件装不上时，临时放开安装策略再装，装完自动恢复，不去就不动。\n\n### 修复\n\n- **主页替身只按电视品牌判断，不再看操作用的手机**：以前用小米/红米手机连 TCL 等其它品牌电视升级桌面时，工具会把手机品牌当成分辨依据，误给电视装上主页替身（`com.ts.launcher`），可能造成桌面异常。现在只读被连接电视的品牌和型号：只有小米电视/小米盒子才装替身，其它品牌不装。已装替身的不受影响，需要移除时在工具里手动移除。"
+  "notes": "## 1.6.1（构建号 197）小版本：连接更稳、更快，界面日志不再刷屏。\n\n### 改进\n\n- **连接不再莫名掉线**：电视的 ADB 服务会清理长时间没数据的会话，以前连上后几十秒就全命令超时、断连。现在空闲时发轻量心跳保住会话，切到后台也不会断。\n- **连接更快**：连上后只做最少探测（2 条命令），机型识别、自启核验、传输探测等重步骤挪到真正用到它的页面再做；不会一连上就连发十几条命令把电视拖慢。\n- **命令不再互相抢通道**：多条命令并发时会串话（读到别的命令的结果、随机超时）。现在命令串行执行，稳定得多。\n- **日志清爽**：握手细节、耗时统计、逐条命令过程不再刷在界面上；失败和成功照常显示，完整排障证据仍可从「设备诊断包」导出。"
 }
