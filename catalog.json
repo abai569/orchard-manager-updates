@@ -119,10 +119,10 @@
     },
     {
       "key": "ime",
-      "name": "orange-ime-2.8.9.apk",
+      "name": "orange-ime-2.9.0.apk",
       "packageName": "com.android.tvremoteime",
-      "versionName": "2.8.9",
-      "versionCode": 20863,
+      "versionName": "2.9.0",
+      "versionCode": 20900,
       "minSdk": 21,
       "action": "ENABLE_IME",
       "abi": [
@@ -131,15 +131,15 @@
         "x86",
         "x86_64"
       ],
-      "size": 7964736,
-      "sha256": "3f80d926af3aec656e2557731a8d7850a7cc30a1fd2831708d87dcb99746e11d",
+      "size": 7965211,
+      "sha256": "0b2a9d381016898ad96b650add43e4a728d80bc06de1f1e944f65fa39052da8c",
       "urls": [
-        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
-        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
-        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk",
-        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.8.9/orange-ime-2.8.9.apk"
+        "https://gitee.com/abai569/orchard-manager-updates/releases/download/ime-2.9.0/orange-ime-2.9.0.apk",
+        "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.9.0/orange-ime-2.9.0.apk",
+        "https://gh.monlor.com/https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.9.0/orange-ime-2.9.0.apk",
+        "https://github.com/abai569/orchard-manager-updates/releases/download/ime-2.9.0/orange-ime-2.9.0.apk"
       ],
-      "notes": "本次升级内容：\n· 遥控面板重构：左右各 2 键对称，＋/－ 移到圆盘下方三等分点，键盘整体上移\n· 输入与剪贴板两排按钮宽度对齐；「复制到手机」简化为「复制」\n· 状态带去掉版本号；「点击升级」链接改为 139 网盘"
+      "notes": "本次升级内容：\n· 设备状态卡片默认折叠，点标题展开；收起时也显示「在线 · 权限计数」摘要\n· BUG反馈 改为贴底布局：内容不满屏时停在屏幕底部，满屏后随页面滚动；输入法弹出时不再被顶起"
     },
     {
       "key": "juguo",
