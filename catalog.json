@@ -137,19 +137,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.6.0.apk",
+      "name": "juguotv-3.6.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.6.0",
-      "versionCode": 36018,
+      "versionName": "3.6.1",
+      "versionCode": 36127,
       "minSdk": 19,
-      "size": 4040356,
-      "sha256": "0e32ce8392a2da9990de614b07d307fe2661d4c3fbea927d4bda87142d5265c3",
+      "size": 4055847,
+      "sha256": "9645aa83a5b03f0fd3977c7d033ba139325aa0467f6d6034a1bbd42bcd967a2c",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.0/juguotv-3.6.0.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.0/juguotv-3.6.0.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.0/juguotv-3.6.0.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk"
       ],
-      "notes": "· ★取流根因修复：冷启动注册不再上报写死设备号，让服务端发全新身份，修复部分剧集取流空正文/110001（鬼域新序第1/3/4/5/6集真机已全部出 1080P）· 自定义设备ID：可填官方 DID 且真正进入取流链路，电视端 16 位数字键盘、输满自动保存、修复闪退· 榜单：二级分类改热播第一/推荐第二，详情返回不再跳回首个分类，焦点落到即切换· 外挂热更：签名/取流规则改为外挂下载+验签，改规则不用出包；新增取流/注册落盘诊断· 含 3.5.2 全部内容（搜索 V5Signer 修复提速、链级成功记忆、预取、播放器闪退修复、发现页/榜单连续加载等）"
+      "notes": "· 播放器状态行倍率后显示实际编码 avc1，底部「编码」按钮恢复显示硬解/软解· 手机转码开关的「开」字只要开启就始终绿色，不随控制栏显隐变化· 播放时隐藏进度时间，暂停/缓冲/结束或呼出控制栏时显示；右上角时钟跟随控制栏 2.6 秒后一起收起，暂停时控制栏不再自动消失· 手机高清流开播卡顿修复：HLS 分片目标对齐 2 秒关键帧、播放列表按实际分片声明时长，电视约每 2 秒刷新列表，首片后能及时发现后续分片，不再卡一下· 手机高清流总时长固定为源片时长，不再随转码分片增长；首片就绪即起播，等待压缩到 2～3 秒· 切集后按实际选中档位和解码方式刷新清晰度/编码按钮· 首页推荐加载提速：首屏只补齐一排即先渲染，后续靠下滑分页加载"
     },
     {
       "key": "file",
