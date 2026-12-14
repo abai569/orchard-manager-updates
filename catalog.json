@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "apps": [
     {
       "key": "desktop",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.1.4",
-          "versionCode": 327,
-          "name": "ChenglongTV-2.1.4.apk",
-          "size": 10241560,
-          "sha256": "56ad807a0d7056cdbb4d45cc7f9a6f351a2ddfce6fc661a1733c25e973704134",
+          "versionName": "2.1.5",
+          "versionCode": 331,
+          "name": "ChenglongTV-2.1.5.apk",
+          "size": 10246109,
+          "sha256": "ed179e2ba3ab10ce253e9ac6f829095b16cef9f7ace7c9f3075322f5b0c9958f",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.1.4-G.apk",
-          "size": 10240079,
-          "sha256": "3d827c0fc816b3c4cae6a1e6d1ba2c48d3a09613cd2d8b9b2e5f6901141566af",
+          "name": "ChenglongTV-2.1.5-G.apk",
+          "size": 10244824,
+          "sha256": "2f0cec6cfd0bf35ca57a213ea7d4865fa33415e4d354a4d162e61ffacc6c327e",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.1.4/327/ChenglongTV-2.1.4-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.1.5/331/ChenglongTV-2.1.5-G.apk"
           ],
-          "versionName": "2.1.4",
-          "versionCode": 327,
+          "versionName": "2.1.5",
+          "versionCode": 331,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
