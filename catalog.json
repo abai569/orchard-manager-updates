@@ -6,7 +6,7 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.0.0",
+      "versionName": "2.2.0",
       "versionCode": 338,
       "minSdk": 21,
       "abi": [
@@ -17,30 +17,30 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.0.0",
+          "versionName": "2.2.0",
           "versionCode": 338,
-          "name": "ChenglongTV-2.0.0.apk",
-          "size": 10257922,
-          "sha256": "9c8107002faf5d2257a5e55cdfc37b379e7f653ba901023cc49e8d9bb9b27f61",
+          "name": "ChenglongTV-2.2.0.apk",
+          "size": 10257923,
+          "sha256": "aa2f8dbde2ff4d698282f2f61df40ee2566b63485c9bbdea9fc9a11b557c7cfb",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.0.0-G.apk",
-          "size": 10256098,
-          "sha256": "b4dfe3168c249153ab093402ebedbf08c652890b19f6916ad25a405c5fc3a5ba",
+          "name": "ChenglongTV-2.2.0-G.apk",
+          "size": 10257083,
+          "sha256": "919b2d77dc0dea25b99096f86a139d22b6267b143c054a760c41ab4f8bfeb140",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.0.0/338/ChenglongTV-2.0.0-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk"
           ],
-          "versionName": "2.0.0",
+          "versionName": "2.2.0",
           "versionCode": 338,
           "packageName": "app.chenglong.tv"
         },
@@ -62,10 +62,10 @@
       "updated": "2026-12-15",
       "notesHistory": [
         {
-          "v": "2.0.0",
+          "v": "2.2.0",
           "zh": [
-            "新增「一键上传日志」：在控制中心「关于桌面」页或手机设置页点「上传日志」，上传本机脱敏诊断信息后会得到 6 位数字反馈码，把码发到抖音粉丝群即可帮助我们定位问题；不含账号、Wi-Fi 名称、IP 地址和图片。",
-            "上传日志按钮样式调整：色块与说明文字同宽、文字居中，上下留白收紧。"
+            "新增「一键上传日志」：在控制中心「关于桌面」页或手机设置页点「上传日志」，上传本机脱敏诊断信息后会得到 6 位数字反馈码，把码发到抖音粉丝群即可帮助定位问题；不含账号、Wi-Fi 名称、IP 地址和图片。",
+            "上传日志按钮背景与说明文字同宽、文字居中，上下留白收紧。"
           ]
         },
         {
