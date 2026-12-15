@@ -134,19 +134,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.6.2.apk",
+      "name": "juguotv-3.6.2.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.6.2",
-      "versionCode": 36200,
+      "versionName": "3.6.2.1",
+      "versionCode": 36201,
       "minSdk": 19,
-      "size": 4057820,
-      "sha256": "2273059fccfd63b30eb5718a7cbb177f3e0f4b01ab8c5c7eba204cecab87f4bc",
+      "size": 4058200,
+      "sha256": "fbb6db9bd78be2903d6acb13cb1d08a2cf4a998dad088dedc65558b13dccb813",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.1/juguotv-3.6.2.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.1/juguotv-3.6.2.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.1/juguotv-3.6.2.1.apk"
       ],
-      "notes": "本次升级内容：\n· 项目地址 https://github.com/abai569/juguotv 常驻显示（手机端整行可点击）\n· 发现页（推荐/真人剧/漫剧）首屏至少 12 部铺满一屏，首包先出图、后台补量不挡可见\n· 修复往下按翻页报「加载失败（响应异常）」：对齐竞品 stale 语义，命中缓存只先出图并关掉翻页，后台用空游标重拉首屏补到 12 部成功后才重建游标放开翻页，失败静默保留缓存\n· 发现页进入后台并发预热三频道缓存切 tab 秒开；榜单页、分类页缓存先行冷启动先出图后台刷新\n· 启动缓存有效期 10 分钟延长到 24 小时；发现页与首页缓存文件隔离互不清空\n· 电视端按钮焦点三态：焦点橙字橙框、选中无焦点橙字浅灰框、普通默认，覆盖导航/站点/筛选/选集/榜单/首页"
+      "notes": "本次升级内容：\n· 项目地址 https://github.com/abai569/juguotv 常驻显示（手机端整行可点击）\n· 橘果 3.6.2.1（versionCode 36201，可覆盖 3.6.2/36200 及更早全部版本），签名不变。标准版与 Pro 版双版齐发。\n· 手机端互联控制页时间改用源片总时长口径，不再随 HLS 分片边播边涨。\n· 电视端播放器「手机转码 开」字创建时即为绿色，不再出现打开控制栏瞬间白→绿跳变。\n· 电视播放器点「手机转码」开关：未连接手机时电视主动连接一次——连上提示「已成功连接手机并开始转码」，连不上提示「请到手机端打开互联服务」，开关不误翻转。\n· 手机端互联控制页状态文案统一加「互联」前缀（互联服务未开启/已开启），播放卡片标题去重，不再与控制卡片重复提示同一状态。\n· 切集行为回归 3.6.2 正式版逻辑（本地取流为 Media3 队列无缝切换，不加多余遮罩）。\n· 3.6.2 全部能力保留：发现页首屏 12 部铺满、翻页响应异常修复、三频道预热、榜单分类缓存先行、TTL24h、缓存隔离、电视端按钮焦点三态。播放器、绿屏降档判断、详情页与提示等既有能力全部保留。"
     },
     {
       "key": "file",
