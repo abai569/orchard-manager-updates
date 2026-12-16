@@ -134,19 +134,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.6.2.2.apk",
+      "name": "juguotv-3.6.2.3.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.6.2.2",
-      "versionCode": 36202,
+      "versionName": "3.6.2.3",
+      "versionCode": 36203,
       "minSdk": 19,
-      "size": 4059698,
-      "sha256": "e5733ee6a8c8a371190ae689a38de9318bec1f78f396a054351060596ac67bc1",
+      "size": 4059913,
+      "sha256": "fe3b6e0c2890969a297969d4b9a08d0ba44e4a1b4f43b43665044810ca6f95b4",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.2/juguotv-3.6.2.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.2/juguotv-3.6.2.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.2/juguotv-3.6.2.2.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.3/juguotv-3.6.2.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.3/juguotv-3.6.2.3.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.3/juguotv-3.6.2.3.apk"
       ],
-      "notes": "本次升级内容：\n· 橘果 3.6.2.2（versionCode 36202，可覆盖 3.6.2.1/36201 及更早全部版本），签名不变。标准版与 Pro 版双版齐发。\n· 电视点播红果剧集不再因单档 1080P 缓存反复重取，在 1080P 软解与 720P 硬解之间横跳：移除「单档被拒就赌 fplay 补档」的强制重取。\n· 硬解候选全部耗尽时，只对当前集补取一次 preload/level 4；补回的档位先验证实际视频轨可硬解才采用，拿不到再走原有 H.264 与软解兜底。\n· 取流缓存保护：单个长边超过 1920 的高分辨率 HEVC 单档不再覆盖仍有效的 720P 等低档缓存，避免把已验证可硬解的档位挤掉。\n· 两端日志会话头加入版本号、构建号、edition（标准版/Pro）、包名与 mDNS service 类型；mDNS 注册/失败行也带 edition/ver。粉丝反馈连不上时，发来的日志可直接判定是否标准版与 Pro 混装（service 类型不同会导致发现层隔离）。"
+      "notes": "本次升级内容：\n· 橘果 3.6.2.3（versionCode 36203，可覆盖 3.6.2.2/36202 及更早全部版本），签名不变。标准版与 Pro 版双版齐发。\n· 修复自动连播切到下一集时出现绿额头：连播预备下一集时，若原档位都未通过硬解检查，和手动点播一样对下一集补取一次 preload/level 4，补回可硬解档照常入队连播。\n· 连播若最终只剩需软解的档位，不再把它塞进复用中的硬解播放器（否则出绿块），当前集播完后交由正常起播流程处理。\n· 点播入口同步开启上述兼容补取开关，连播与手动点播选档口径一致。"
     },
     {
       "key": "file",
