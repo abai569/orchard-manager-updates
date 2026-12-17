@@ -127,19 +127,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.6.2.5.apk",
+      "name": "juguotv-3.6.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.6.2.5",
-      "versionCode": 36205,
+      "versionName": "3.6.2",
+      "versionCode": 36200,
       "minSdk": 19,
-      "size": 4065684,
-      "sha256": "fccc339e4ff62ec36617be6567c5ac60a1506ceb59ef3c625cfb1488b886df76",
+      "size": 4057820,
+      "sha256": "2273059fccfd63b30eb5718a7cbb177f3e0f4b01ab8c5c7eba204cecab87f4bc",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.5/juguotv-3.6.2.5.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.5/juguotv-3.6.2.5.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2.5/juguotv-3.6.2.5.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.2/juguotv-3.6.2.apk"
       ],
-      "notes": "本次升级内容：\n· 同一台设备切换手机或电视界面，共享观看历史、续播进度和已看状态，无需登录。首次升级自动合并两份旧历史，同一部剧保留最近的观看进度，已删除的旧记录不会重新出现。\n· 收藏、搜索记录和播放设置依然分开保存。局域网同步按本机实时记录合并，避免旧快照覆盖刚保存的进度。\n· 手机界面将下一集预取提前到与电视界面一致的片尾窗口，当前集播放稳定且缓冲足够时开始准备，不改变取流设备画像。"
+      "notes": "本次升级内容：\n· 项目地址 https://github.com/abai569/juguotv 常驻显示（手机端整行可点击）\n· 发现页（推荐/真人剧/漫剧）首屏至少 12 部铺满一屏，首包先出图、后台补量不挡可见\n· 修复往下按翻页报「加载失败（响应异常）」：对齐竞品 stale 语义，命中缓存只先出图并关掉翻页，后台用空游标重拉首屏补到 12 部成功后才重建游标放开翻页，失败静默保留缓存\n· 发现页进入后台并发预热三频道缓存切 tab 秒开；榜单页、分类页缓存先行冷启动先出图后台刷新\n· 启动缓存有效期 10 分钟延长到 24 小时；发现页与首页缓存文件隔离互不清空\n· 电视端按钮焦点三态：焦点橙字橙框、选中无焦点橙字浅灰框、普通默认，覆盖导航/站点/筛选/选集/榜单/首页"
     },
     {
       "key": "file",
