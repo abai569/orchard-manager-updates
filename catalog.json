@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.0",
-      "versionCode": 338,
+      "versionName": "2.2.1",
+      "versionCode": 339,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.0",
-          "versionCode": 338,
-          "name": "ChenglongTV-2.2.0.apk",
-          "size": 10257923,
-          "sha256": "aa2f8dbde2ff4d698282f2f61df40ee2566b63485c9bbdea9fc9a11b557c7cfb",
+          "versionName": "2.2.1",
+          "versionCode": 339,
+          "name": "ChenglongTV-2.2.1.apk",
+          "size": 10270218,
+          "sha256": "6e165d30aa61679ff4366fe94068dd4fb99d8a664fff120ce3dde1cc008ff0e2",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.0-G.apk",
-          "size": 10257083,
-          "sha256": "919b2d77dc0dea25b99096f86a139d22b6267b143c054a760c41ab4f8bfeb140",
+          "name": "ChenglongTV-2.2.1-G.apk",
+          "size": 10269155,
+          "sha256": "b8f435f2f101fa58b2da7dc709021a59b2f558fdf7a1cd1e59f093baf8935155",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.0/338/ChenglongTV-2.2.0-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk"
           ],
-          "versionName": "2.2.0",
-          "versionCode": 338,
+          "versionName": "2.2.1",
+          "versionCode": 339,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,8 +59,15 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "notesHistory": [
+        {
+          "v": "2.2.1",
+          "zh": [
+            "TCL／雷鸟开机兼容：开机守护和桌面拉起延后到系统开机完成，解锁前不申请按键过滤。在其他应用中按主页键时由系统先处理，可能短暂显示原厂桌面。",
+            "配置备份与恢复：「关于桌面」新增「备份配置」和「恢复配置」，在本机保存桌面布局与应用归类、壁纸和屏保选项、桌面宠物及答题解锁的 JSON 配置。手动备份保存在应用私有目录，卸载会删除备份。守护配置和媒体文件不在备份范围内。"
+          ]
+        },
         {
           "v": "2.2.0",
           "zh": [
@@ -90,20 +97,6 @@
           "zh": [
             "关闭守护后不再被自动抢回：以前关掉守护，开机、唤醒或自愈逻辑又会把守护重新启用、把桌面抢回去。现在关了就保持关闭，只有你重新开启守护才会恢复。",
             "跑马灯转完一整圈：图标焦点跑马灯 2 秒内完整跑完一圈，不再出现尾部没走完就消失的问题。"
-          ]
-        },
-        {
-          "v": "2.1.1",
-          "zh": [
-            "控制中心按钮无操作 10 秒后自动隐藏，按任意键立刻恢复显示。",
-            "桌面视频壁纸、视频屏保各加声音开关：关掉后静音且音量条收起，互不影响，默认开。",
-            "屏保「开始时间」改名「无操作后」并加说明：无人操作多久后自动进屏保，选「从不」就不自动进入。",
-            "修小猫钓鱼左下角焦点框：不再横跨一大片空白，收紧到按钮本身大小。",
-            "横幅/方格图标样式切换加淡出淡入过渡，不再卡一下。",
-            "小猫钓鱼、锦鲤池塘打盹从 15 秒缩短到 10 秒。",
-            "修上传中文名视频后壁纸库里显示乱码的问题。",
-            "移除视频壁纸「播放方式」选项（静止时/一直）——它实际不起作用，选哪个都一直播放。",
-            "控制中心「关于桌面」恢复升级提示：有新版本时按钮后面显示橙色圆点。"
           ]
         }
       ]
