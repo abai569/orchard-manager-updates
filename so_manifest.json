@@ -1,15 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "abis": {
     "arm64-v8a": {
       "url": "https://gitee.com/abai569/orchard-manager-updates/raw/master/config/so/liblvguo_core_arm64.so",
-      "sha256": "6fa76776ca7761f5a61f63af9d168c179d7040537ddd44bdcc9d1393b6b4c930",
-      "size": 5372744
+      "sha256": "842bca8baa5ef3c8aa8720ce752cd7c21d6d205708117ecdf152e7fb8819a9bb",
+      "size": 5413680
     },
     "armeabi-v7a": {
       "url": "https://gitee.com/abai569/orchard-manager-updates/raw/master/config/so/liblvguo_core_armv7.so",
-      "sha256": "a181f48890e367af76842541c544ef5eb5e0bd1177afa7bba3ef5afa7503b431",
-      "size": 3418472
+      "sha256": "1a8fa94301de35465e76a5815fce69311365f9f089a8ca8dd850003402523740",
+      "size": 3441452
     }
   }
 }
