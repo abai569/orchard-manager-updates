@@ -127,19 +127,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.6.3.apk",
+      "name": "juguotv-3.7.0.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.6.3",
-      "versionCode": 36300,
+      "versionName": "3.7.0",
+      "versionCode": 37000,
       "minSdk": 19,
-      "size": 4069541,
-      "sha256": "b7cba5eb1529223411a2a0990f68af16bb4b3cf1fba514ac37f953abb8738033",
+      "size": 8479438,
+      "sha256": "941bb1f5c6ec1434cd41ceae1ea1ce0846539272ce43b62570548b6c9fd5c8d3",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.3/juguotv-3.6.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.3/juguotv-3.6.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.3/juguotv-3.6.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.0/juguotv-3.7.0.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.0/juguotv-3.7.0.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.0/juguotv-3.7.0.apk"
       ],
-      "notes": "本次升级内容：\n项目地址 https://github.com/abai569/juguotv 常驻显示\n橘果 3.6.3（versionCode 36300，可覆盖 3.6.2/36200 及更早全部版本），签名不变。标准版与 Pro 版双版齐发。\n\n本版重点：取流更快（对齐竞品协议），电视详情页与选季重排，片尾单集预取统一，在线更新安装器修复，跨季改名识别。\n\n取流与协议（手机/电视共用 core）\n- 新增两条前台单集优先探测路径，命中即用、未命中自动回退原链：一条对齐果多 TV 的单集注册身份 + video_model/v1 取流；一条对齐 N3urda 元老版 74532/74732 协议路径（field21=369）。接在快取流之后，只在本集前台点播、非静默、非冷却时触发，不影响在播剧。\n- 区分三条失败轮换路径，避免互相打断：主链整链连续 6 次空响应后换身份、最多 3 轮；playbackRequestFast 空一次立即换、最多 3 次；补批三段全空且写盘 0 时换一次再补。换身份仍在取流锁内与前台点播串行，只影响下一次取流。\n\n预取（手机/电视统一为一条路径）\n- 取消开播携带多集、5～6 集批量、详情页整批预取；统一为每集播放到最后约 30 秒、播放稳定且缓冲足够时，只预取紧接的下一集。\n- 保留电视端绿屏降档判断与手机端原解码路径，均不改设备画像。\n\n电视端详情页与选季\n- 详情信息区第一行集中放：播放/继续第 N 集、跳转集数、收藏、完整简介；第二行为可横向滚动的季入口。\n- 删除「相关作品」区块与「其他季」行头；季按钮显示「第 N 季」。\n- 焦点规则：在「播放/继续第 N 集」上按下直接到达当前集；当前集上按回到「加载更早的剧集」与季入口。原「加载更早」文案改为「加载更早的剧集」。\n- 修复改名剧（如《鬼域新序》第二季改名《异域新序第二季》）在「其他季」里找不到的问题：按官方季号 season_index 关联合并，改名后仍聚到同一季家族。\n\n在线更新\n- 修复「下载完成拉不起系统安装器」：改用 PackageInstaller.Session 写 APK 后 commit，由系统安装服务弹确认框，不再依赖隐式 Intent 匹配厂商组件名或 FileProvider Uri 授权；session 不可用时降级原多入口。新增 UpdateInstallReceiver 处理 STATUS_PENDING_USER_ACTION 拉起确认页并回写进度窗状态，电视 ROM 上更稳。\n\n其它（3.6.2 之后累积、此前以小版本发布过的改动，本版一并正式收录）\n- 同机切换手机/电视界面共用观看历史、续播进度、已播分集与看完标记，升级后自动合并旧记录；收藏、搜索记录、播放设置仍按界面分开。\n- 手机端取流恢复原有缓存覆盖行为（低档保护仅电视端生效），修复手机取流变慢。\n- 连播/点播补回可硬解档，修复切下一集绿额头；移除单档 1080P 强制重取，避免软解/硬解横跳。\n- 电视竖屏剧选「横屏」按旋转后比例铺满（只转视频层，HUD/控制栏不动）；「第 X 集 · 共 Y 集」移到进度条下方。\n- 取流补批三段全空时换身份再补一批，让片尾那批预取真正写盘、切集命中缓存。\n\n标准版：以上通用改动全部包含。\nPro 版：包含标准版全部，另含手机互联转码、绿屏降档判断（基于实际档位/编码/解码器）、详情页与提示、多站点等 Pro 专属能力。"
+      "notes": "本次升级内容：\n项目地址 https://github.com/abai569/juguotv 常驻显示\n橘果 3.7.0（versionCode 37000，可覆盖此前全部版本），签名不变。标准版与 Pro 版双版齐发。\n\n项目地址 https://github.com/abai569/juguotv 常驻显示\n\n本版重点：1080P 取流、so 外挂热更、弹幕、搜索、电视选集与季匹配。\n\n- 取流：接入绿果核心 so，真机实测 1080P（1920×1080）。\n- so 外挂：标准版/Pro 版都内置，Gitee 主源 + CHFS 兜底热更，首次冷启动即生效；带校验与失败回退。\n- 弹幕：so 通道优先，失败落回原接口。\n- 搜索：红果主站走 so，失败落回原链。\n- 电视端：集数区间条（1-100 / 101-200 …）常显横滚；选季按官方专辑归属，不再漏同系列剧。\n- 预取：片尾约 30 秒只预取下一集；绿屏降档、手机解码路径不变。\n\n标准版：以上通用改动全部包含。\nPro 版：另含手机互联转码、绿屏降档判断、多站点等 Pro 专属能力。"
     },
     {
       "key": "file",
