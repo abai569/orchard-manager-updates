@@ -127,19 +127,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.3.apk",
+      "name": "juguotv-3.7.3.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.3",
-      "versionCode": 37301,
+      "versionName": "3.7.3.1",
+      "versionCode": 37303,
       "minSdk": 19,
-      "size": 14592890,
-      "sha256": "09244fb1fb91a2636622bdd54a5db74fb15ecfea249e3ea6629bf8d9625b9b3f",
+      "size": 14592758,
+      "sha256": "b0a3fa46b95e3264d1ca60698c2b49e7506234da90ebb6e5ee009e1c061fd6d9",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3-r1/juguotv-3.7.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3-r1/juguotv-3.7.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3-r1/juguotv-3.7.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk"
       ],
-      "notes": "本次升级内容：\n橘果 3.7.3 构建号递进重发（versionCode 37301），签名不变，可覆盖 37300 及此前全部版本。\n\n· 账户历史：云端剧集资料接口空响应不再清空整页历史，保留已读到的剧集、集数和播放进度。\n· 账号文案：用户可见的 so 账号/so 登录统一为橘果账号/橘果账号登录，评论入口统一固定「发表评论」。\n· 剧评弹窗：发表评论按钮置顶靠右、宽度按文字；按钮文本居中；删除多余关闭按钮；评论内容字号缩小。\n· 详情页简介：两端去掉灰色背景，仅保留文字与必要的焦点描边。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
+      "notes": "本次升级内容：\n橘果 3.7.3.1 正式版（versionCode 37303，双版齐发），签名不变，可覆盖此前全部版本。\n\n· 账户观看历史：改用 read_history/list/v1（对齐绿果/果多），列表自带剧名、封面、集数、播放进度，一次请求即可渲染；不再依赖会空响应的 multi-detail，历史页不再出现「剧集+数字ID」占位和空白封面。\n· 剧评弹窗：标题与发表评论按钮水平对齐。\n· 激活弹窗：输入框提示改为「加 abai569 购买」。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
     },
     {
       "key": "file",
