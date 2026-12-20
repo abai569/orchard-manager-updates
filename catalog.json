@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.1",
-      "versionCode": 339,
+      "versionName": "2.2.3",
+      "versionCode": 349,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.1",
-          "versionCode": 339,
-          "name": "ChenglongTV-2.2.1.apk",
-          "size": 10270218,
-          "sha256": "6e165d30aa61679ff4366fe94068dd4fb99d8a664fff120ce3dde1cc008ff0e2",
+          "versionName": "2.2.3",
+          "versionCode": 349,
+          "name": "ChenglongTV-2.2.3.apk",
+          "size": 10235721,
+          "sha256": "eff122f453d8a946e68b51688dc26ea9a957fbb97f33a21a0af041f5f8d4b88d",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.1-G.apk",
-          "size": 10269155,
-          "sha256": "b8f435f2f101fa58b2da7dc709021a59b2f558fdf7a1cd1e59f093baf8935155",
+          "name": "ChenglongTV-2.2.3-G.apk",
+          "size": 10279520,
+          "sha256": "562d8a082118fc3cd7a77daf2f2afd56477c288b2d957003c65a9da9013bdd03",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.1/339/ChenglongTV-2.2.1-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk"
           ],
-          "versionName": "2.2.1",
-          "versionCode": 339,
+          "versionName": "2.2.3",
+          "versionCode": 349,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,8 +59,22 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "notesHistory": [
+        {
+          "v": "2.2.3",
+          "zh": [
+            "跟随 App 壁纸重做：选中跟随 App 壁纸后，桌面会浮起当前 App 的图标群，大小错落、带主题色光带和上下浮动；图标样式跟随桌面设置（方形图标或横幅），近处清晰、远处虚化，切换 App 时位置与配色一起变化。",
+            "图标避让：图标群避开时钟与底部 Dock，不重叠、不出屏；尺寸收敛，不再遮挡桌面信息。"
+          ]
+        },
+        {
+          "v": "2.2.2",
+          "zh": [
+            "通用版开机隔离：通用版不再执行守护自愈、开机接管或无障碍恢复链，避免在 TCL 等电视上与系统开机调度冲突。",
+            "通用版保持纯 HOME：标准版移除守护开机、无障碍、通知监听和使用记录守护组件；守护能力只保留在 G 版。"
+          ]
+        },
         {
           "v": "2.2.1",
           "zh": [
@@ -81,22 +95,6 @@
             "通用版点「开启守护」不再进守护配置页：提示「通用版无需开启守护」，首次点击拉起一次系统默认桌面设置页，之后点击只提示。守护版仍走原来的守护配置流程。",
             "扫码设置页不再只显示空白二维码：明确提示正在生成、未连接局域网、设置服务启动失败或二维码生成失败，方便判断该查网络还是重新打开页面。",
             "对外名称统一：原「普通版 / 标准版」改称「通用版」，桌面只有通用版和守护版两种说法；内部清单字段和升级路径保持兼容，老版本可正常覆盖升级。"
-          ]
-        },
-        {
-          "v": "2.1.5",
-          "zh": [
-            "小猫钓鱼：音效默认关闭，保留已保存的选择；重绘桶内清水和游动的鱼。",
-            "锦鲤池塘：修正首帧误判回退和素材重复加载；素材就绪后无需退出控制中心即可继续加载。",
-            "桌面设置：修正锦鲤池塘和小猫钓鱼的 Dock 底框错位；电视设置的二选一开关统一为开在左、关在右。",
-            "渲染资源：缩小瓦片位图、减少海报缓存，缩短锦鲤池塘闲置资源保留时间。"
-          ]
-        },
-        {
-          "v": "2.1.4",
-          "zh": [
-            "关闭守护后不再被自动抢回：以前关掉守护，开机、唤醒或自愈逻辑又会把守护重新启用、把桌面抢回去。现在关了就保持关闭，只有你重新开启守护才会恢复。",
-            "跑马灯转完一整圈：图标焦点跑马灯 2 秒内完整跑完一圈，不再出现尾部没走完就消失的问题。"
           ]
         }
       ]
