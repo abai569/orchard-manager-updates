@@ -125,19 +125,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.4.3.apk",
+      "name": "juguotv-3.7.4.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.4.3",
-      "versionCode": 37404,
+      "versionName": "3.7.4.2",
+      "versionCode": 37403,
       "minSdk": 19,
-      "size": 14599724,
-      "sha256": "8cce0e08ab0712306ce1af48feaabffd35e39eea1a214fd910446dd80362f0bb",
+      "size": 14599722,
+      "sha256": "3d23480ee4b190c2cf0896bc876bf3346451d413b99af194dda224c55cbee282",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.3/juguotv-3.7.4.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.3/juguotv-3.7.4.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.3/juguotv-3.7.4.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.2/juguotv-3.7.4.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.2/juguotv-3.7.4.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4.2/juguotv-3.7.4.2.apk"
       ],
-      "notes": "本次升级内容：\n橘果 3.7.4.3 正式版（versionCode 37404，双版齐发），签名不变，可覆盖此前全部版本。含 3.7.4.2 全部内容。\n\n· 手机端：修复站点页切换二级分类后列表往前跳回顶部的问题——切分类前先保存当前滚动位置，重建后恢复原处。\n· 电视端：顶栏导航移除「预约」入口，预约改从「设置 → 其他设置」进入；预约页功能不变。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
+      "notes": "本次升级内容：\n橘果 3.7.4.2 正式版（versionCode 37403，双版齐发），签名不变，可覆盖此前全部版本。含 3.7.4.1 全部内容。\n\n· 取流层：视频服务器对分段请求返回 HTTP 502 时，不再直接判定播放失败，自动退化为不带 Range 的全量读取重试，提升在网络网关/代理异常下的播放成功率。\n· 播放诊断页：对外文案统一使用「橘果」命名；起播成功但自动重试导致实时状态被清空时，诊断页回退显示上次起播的清晰度与档位快照，避免误显示「未播放/档位空」。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
     },
     {
       "key": "file",
