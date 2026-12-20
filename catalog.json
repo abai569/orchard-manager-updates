@@ -127,19 +127,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.3.1.apk",
+      "name": "juguotv-3.7.4.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.3.1",
-      "versionCode": 37303,
+      "versionName": "3.7.4",
+      "versionCode": 37400,
       "minSdk": 19,
-      "size": 14592758,
-      "sha256": "b0a3fa46b95e3264d1ca60698c2b49e7506234da90ebb6e5ee009e1c061fd6d9",
+      "size": 14598176,
+      "sha256": "2d316d22168dc5a449a1e4b1427a09b5f93d09410f6c4808a1c119fa6116ec9d",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.3.1/juguotv-3.7.3.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4/juguotv-3.7.4.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4/juguotv-3.7.4.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.4/juguotv-3.7.4.apk"
       ],
-      "notes": "本次升级内容：\n橘果 3.7.3.1 正式版（versionCode 37303，双版齐发），签名不变，可覆盖此前全部版本。\n\n· 账户观看历史：改用 read_history/list/v1（对齐绿果/果多），列表自带剧名、封面、集数、播放进度，一次请求即可渲染；不再依赖会空响应的 multi-detail，历史页不再出现「剧集+数字ID」占位和空白封面。\n· 剧评弹窗：标题与发表评论按钮水平对齐。\n· 激活弹窗：输入框提示改为「加 abai569 购买」。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
+      "notes": "本次升级内容：\n橘果 3.7.4 正式版（versionCode 37400，双版齐发），签名不变，可覆盖此前全部版本。含 3.7.3.1 全部内容。\n\n· 设置页重规划：顶部「播放器设置 / 其他设置」一级分类（焦点即选中、选中下划线），每个分类内双列。\n· 播放器设置首项为「播放器显隐」；其他设置首行整行「设备互联」，其下双列固定：右列为 备份与恢复 / 设备UI类型 / 设备ID信息 / 在线更新，左列 Pro版为 站点授权 / 预约 / 我的收藏 / 调试，通用版为 预约 / 我的收藏 / 调试 / 反馈。\n· 播放器显隐：控制栏收起后可选常显 剧名 / 集数 / 时钟 / 进度条，起播即显示、去黑底、自绘圆角迷你进度条；弹窗改单列逐行勾选。\n· 预约入口：设置页新增「预约 · 云端预约 / 已上线 / 待上线」，直达预约页，与手机端对齐。\n· 手机端：播放器显隐移到设置第一项，弹窗改自绘勾选行。\n· 通用版：以上改动全部包含。\n· Pro版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。\n"
     },
     {
       "key": "file",
