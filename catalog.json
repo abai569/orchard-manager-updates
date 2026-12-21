@@ -125,19 +125,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.5.1.apk",
+      "name": "juguotv-3.7.5.3.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.5.1",
-      "versionCode": 37503,
+      "versionName": "3.7.5.3",
+      "versionCode": 37505,
       "minSdk": 19,
-      "size": 14600671,
-      "sha256": "1281d60f7f89cce48cb3d7f2f445a9ea676dd0b8d2453eb1e0e09ddd2ce59342",
+      "size": 14609065,
+      "sha256": "efdd6735e2304b767381ae11fe0abeee2eeeaa78deaf726411ff8868a7c6f4c7",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.1/juguotv-3.7.5.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.1/juguotv-3.7.5.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.1/juguotv-3.7.5.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.3/juguotv-3.7.5.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.3/juguotv-3.7.5.3.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.3/juguotv-3.7.5.3.apk"
       ],
-      "notes": "本次升级内容：\n电视端首页、榜单、历史、分类和站点页卡片统一预留两行剧名，短标题也保留第二行空间。首页焦点切换不改变标题区高度，榜单、分类和站点页空间不足时优先缩海报。"
+      "notes": "本次升级内容：\n电视端优化在线更新安装确认，增加手动打开系统安装器的入口。完善 HTTP 502 播放恢复及局域网自动同步。"
     },
     {
       "key": "file",
