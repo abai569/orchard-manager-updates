@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 199,
-  "versionName": "1.6.3",
+  "versionCode": 201,
+  "versionName": "1.6.5",
   "minSdk": 21,
-  "tag": "manager-v1.6.3",
+  "tag": "manager-v1.6.5",
   "apk": {
-    "name": "orange-manager-1.6.3.apk",
-    "size": 2125628,
-    "sha256": "7f1d298aeae2edc6473a1b6c3de21c10c1a969c2bf301822a66045d3e5cb16a0",
+    "name": "orange-manager-1.6.5.apk",
+    "size": 2121532,
+    "sha256": "d2c8647fa5034acdf3f54854262956c92df6eece727a80d698da448c24dd94b0",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.3/orange-manager-1.6.3.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.3/orange-manager-1.6.3.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.3/orange-manager-1.6.3.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk"
     ]
   },
-  "notes": "## 1.6.3（构建号 199）小版本：安装流程和版本命名调整。\n\n### 改进\n\n- **主页替身安装不再误报卡死**：安装小米电视主页替身后，工具会立即结束本次安装动作，等待用户在电视上选择默认桌面；完成后回工具点「验证替身」。\n- **桌面类型名称统一**：工具界面统一显示「通用版」和「守护版」，内部清单字段和历史兼容规则保持不变。\n- **通用版安装后保持守护关闭**：通用版继续直接设置为默认桌面，不自动开启守护，避免默认桌面与守护同时抢前台。"
+  "notes": "## 1.6.5（构建号 201）\n\n- ADB 重连后先确认电视能执行命令，传包优先使用该设备上成功过的通道。\n- 移除安装流程的固定 8 秒超时。安装应答中断时回读电视上的版本和更新时间，无法确认结果时提示核对，不自动重复安装。\n- TCL 通用版沿用临时停用安装器的流程，结束后恢复本次变更。守护版交给电视上的系统安装器确认。\n- 安装日志区分等待电视确认、需要授权和已核验成功。"
 }
