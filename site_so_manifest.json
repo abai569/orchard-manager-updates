@@ -1,15 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "abis": {
     "arm64-v8a": {
       "url": "https://gitee.com/abai569/orchard-manager-updates/raw/master/config/so/libsite_resolver_arm64.so",
-      "sha256": "812b2a6bd9378a5e9e17ce28b8eb38bfd9d0b5b437011cc92a0db877b91c3ed5",
-      "size": 7484368
+      "sha256": "a3768a0add548346b091a4c0969b554587aa1f87025c08278c37ff56532539d3",
+      "size": 7529264
     },
     "armeabi-v7a": {
       "url": "https://gitee.com/abai569/orchard-manager-updates/raw/master/config/so/libsite_resolver_armv7.so",
-      "sha256": "81148e3fdd50f85b3a86e84b6aad7b9168b5df497762a469e7dd419989f93e97",
-      "size": 7596164
+      "sha256": "fa41305c6b5b2574964a6369d3fc7bc72da58ef53d2aec32c2f0565f49bc56ab",
+      "size": 7649524
     }
   }
 }
