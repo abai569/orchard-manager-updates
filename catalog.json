@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.3",
-      "versionCode": 349,
+      "versionName": "2.2.4",
+      "versionCode": 361,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.3",
-          "versionCode": 349,
-          "name": "ChenglongTV-2.2.3.apk",
-          "size": 10235721,
-          "sha256": "eff122f453d8a946e68b51688dc26ea9a957fbb97f33a21a0af041f5f8d4b88d",
+          "versionName": "2.2.4",
+          "versionCode": 361,
+          "name": "ChenglongTV-2.2.4.apk",
+          "size": 10237441,
+          "sha256": "18093585fe69977bd53f64330cff05a0630c0dc7cbec7ad6b012fbf62a3fc7f5",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.3-G.apk",
-          "size": 10279520,
-          "sha256": "562d8a082118fc3cd7a77daf2f2afd56477c288b2d957003c65a9da9013bdd03",
+          "name": "ChenglongTV-2.2.4-G.apk",
+          "size": 10281825,
+          "sha256": "87183386e7155555ade74e40e9ddfbb4ef69bb52725228ec67b23148d83df41e",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.3/ChenglongTV-2.2.3-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.4/ChenglongTV-2.2.4-G.apk"
           ],
-          "versionName": "2.2.3",
-          "versionCode": 349,
+          "versionName": "2.2.4",
+          "versionCode": 361,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,8 +59,16 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-20",
+      "updated": "2026-12-22",
       "notesHistory": [
+        {
+          "v": "2.2.4",
+          "zh": [
+            "跟随 App 壁纸七星北斗：浮起的 7 个图标改为北斗七星布局，按真实时间转向，勺形和勺把位置随时间变化；方形图标模式为五角星，按视星等决定大小与亮度，旋转始终不出屏。",
+            "星空背景：加 50 点错相闪烁星光，七星动态连线从勺尾依次连到勺把再回勺首，配套星轨、银河斜带和流星，整体向右偏移，勺把横向转动不出屏。",
+            "图标切换：修正切换应用时闪一帧横幅图标的问题。"
+          ]
+        },
         {
           "v": "2.2.3",
           "zh": [
@@ -87,14 +95,6 @@
           "zh": [
             "新增「一键上传日志」：在控制中心「关于桌面」页或手机设置页点「上传日志」，上传本机脱敏诊断信息后会得到 6 位数字反馈码，把码发到抖音粉丝群即可帮助定位问题；不含账号、Wi-Fi 名称、IP 地址和图片。",
             "上传日志按钮背景与说明文字同宽、文字居中，上下留白收紧。"
-          ]
-        },
-        {
-          "v": "2.1.6",
-          "zh": [
-            "通用版点「开启守护」不再进守护配置页：提示「通用版无需开启守护」，首次点击拉起一次系统默认桌面设置页，之后点击只提示。守护版仍走原来的守护配置流程。",
-            "扫码设置页不再只显示空白二维码：明确提示正在生成、未连接局域网、设置服务启动失败或二维码生成失败，方便判断该查网络还是重新打开页面。",
-            "对外名称统一：原「普通版 / 标准版」改称「通用版」，桌面只有通用版和守护版两种说法；内部清单字段和升级路径保持兼容，老版本可正常覆盖升级。"
           ]
         }
       ]
