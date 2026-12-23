@@ -125,19 +125,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.5.7.apk",
+      "name": "juguotv-3.7.5.8.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.5.7",
-      "versionCode": 37515,
+      "versionName": "3.7.5.8",
+      "versionCode": 37519,
       "minSdk": 19,
-      "size": 14660495,
-      "sha256": "5feb77c8fc91a11e3bc890e9f8f63288ea21c20b1f8a652b6da31c0ea3968f1f",
+      "size": 14672033,
+      "sha256": "c178be536d742f76658bfea022b4417d4ce2c91f37a7fa8817710156f85d47b4",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.8/juguotv-3.7.5.8.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.8/juguotv-3.7.5.8.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.8/juguotv-3.7.5.8.apk"
       ],
-      "notes": "本次升级内容：\n局域网自动同步改为两端静默合并：同步时不再弹进度窗，合并后仅静默刷新记录。\n手机端仅在真正退出播放器时触发同步与进度推送；切 App、按 Home、锁屏或下拉通知栏不再触发同步。\n播放器文字统一纯白无阴影：电视与手机的常显剧名、集数「第X集 共N集」、时钟及快进提示全部去掉阴影。"
+      "notes": "本次升级内容：\n新增「防尴尬模糊」开关：笔盒、黄果、剧果、番果四个站点各自独立控制、默认模糊；站点页海报与历史记录封面按所属站点同步模糊，点眼睛按钮切换清晰/模糊并记住状态。\n站点页眼睛按钮：手机端位于刷新行居右，电视端紧挨刷新按钮右边、与刷新同框同高，焦点链顺畅可达。\n修复手机端切换导航后防尴尬模糊开关失效。"
     },
     {
       "key": "file",
