@@ -125,19 +125,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.5.6.apk",
+      "name": "juguotv-3.7.5.7.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.5.6",
-      "versionCode": 37511,
+      "versionName": "3.7.5.7",
+      "versionCode": 37515,
       "minSdk": 19,
-      "size": 14660257,
-      "sha256": "3510bdf021dca3948f00cb732a9a343817db56da0c01f61810d05101099029d3",
+      "size": 14660495,
+      "sha256": "5feb77c8fc91a11e3bc890e9f8f63288ea21c20b1f8a652b6da31c0ea3968f1f",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.6/juguotv-3.7.5.6.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.6/juguotv-3.7.5.6.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.6/juguotv-3.7.5.6.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.7/juguotv-3.7.5.7.apk"
       ],
-      "notes": "本次升级内容：\nPro 版新增番果站点：8 条线路，支持分类、搜索、详情与选集；搜索页番果并入「果果」一并检索，站点浏览页仍为独立入口。\n番果解析：分类/搜索页 RSC 的 `contentCode` 系列识别，默认占位图按作品 ID 回填真实封面；站点 so 热更升 v3。\n封面缓存：对代理型图片 URL 保留完整 query，避免不同封面塌缩成同一张图；其余站点缓存策略不变。\n集数显示：列表页无集数字段的系列作品，后台限流补拉详情并局部刷新徽章，不再误显示「共1集」或进详情返回才显示集数。\n通用版：以上封面缓存与集数显示改进全部包含。\nPro 版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。"
+      "notes": "本次升级内容：\n局域网自动同步改为两端静默合并：同步时不再弹进度窗，合并后仅静默刷新记录。\n手机端仅在真正退出播放器时触发同步与进度推送；切 App、按 Home、锁屏或下拉通知栏不再触发同步。\n播放器文字统一纯白无阴影：电视与手机的常显剧名、集数「第X集 共N集」、时钟及快进提示全部去掉阴影。"
     },
     {
       "key": "file",
