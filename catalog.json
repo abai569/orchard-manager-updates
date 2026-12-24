@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.5",
-      "versionCode": 362,
+      "versionName": "2.2.6",
+      "versionCode": 363,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.5",
-          "versionCode": 362,
-          "name": "ChenglongTV-2.2.5.apk",
-          "size": 10243425,
-          "sha256": "380ec28e681849e15336314547e0aeb7fae1bc5e3e39311e23bd03a9089912b3",
+          "versionName": "2.2.6",
+          "versionCode": 363,
+          "name": "ChenglongTV-2.2.6.apk",
+          "size": 10289294,
+          "sha256": "95eebb4148d229d6c8471260d13e77e43249d6fa0b9e442675b41fbf495bdd99",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.5-G.apk",
-          "size": 10286879,
-          "sha256": "15a5ee024f2e4edd5736a5e998b449414dc7d2b7ffa8f5f5f2bba2f4c9e695eb",
+          "name": "ChenglongTV-2.2.6-G.apk",
+          "size": 10288307,
+          "sha256": "91f5c6063de025a67f4c6e10d8eae42b99ca5b9951a238c65573cc923a7568c1",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.5/ChenglongTV-2.2.5-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk"
           ],
-          "versionName": "2.2.5",
-          "versionCode": 362,
+          "versionName": "2.2.6",
+          "versionCode": 363,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -61,6 +61,14 @@
       },
       "updated": "2026-12-24",
       "notesHistory": [
+        {
+          "v": "2.2.6",
+          "zh": [
+            "通用版恢复桌面守护：通用版现在和 G 版一样完整保留无障碍守护与复活链。小米等会锁死默认桌面的电视，按主页键也能自动回到橙龙TV；两版差别只在是否声明 HOME（G 版留给拒收桌面安装包的机型）。",
+            "HOME 通用类别：补上 COMMON_HOME 声明，与电视新固件对齐。",
+            "日志上传修复：修正部分电视上传的日志里 logcat 内容为空的问题，反馈码日志现在能带出本进程的运行记录。"
+          ]
+        },
         {
           "v": "2.2.5",
           "zh": [
@@ -88,13 +96,6 @@
           "zh": [
             "通用版开机隔离：通用版不再执行守护自愈、开机接管或无障碍恢复链，避免在 TCL 等电视上与系统开机调度冲突。",
             "通用版保持纯 HOME：标准版移除守护开机、无障碍、通知监听和使用记录守护组件；守护能力只保留在 G 版。"
-          ]
-        },
-        {
-          "v": "2.2.1",
-          "zh": [
-            "TCL／雷鸟开机兼容：开机守护和桌面拉起延后到系统开机完成，解锁前不申请按键过滤。在其他应用中按主页键时由系统先处理，可能短暂显示原厂桌面。",
-            "配置备份与恢复：「关于桌面」新增「备份配置」和「恢复配置」，在本机保存桌面布局与应用归类、壁纸和屏保选项、桌面宠物及答题解锁的 JSON 配置。手动备份保存在应用私有目录，卸载会删除备份。守护配置和媒体文件不在备份范围内。"
           ]
         }
       ]
