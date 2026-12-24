@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "packageName": "app.orchard.manager",
-  "versionCode": 201,
-  "versionName": "1.6.5",
+  "versionCode": 202,
+  "versionName": "1.6.6",
   "minSdk": 21,
-  "tag": "manager-v1.6.5",
+  "tag": "manager-v1.6.6",
   "apk": {
-    "name": "orange-manager-1.6.5.apk",
+    "name": "orange-manager-1.6.6.apk",
     "size": 2121532,
-    "sha256": "d2c8647fa5034acdf3f54854262956c92df6eece727a80d698da448c24dd94b0",
+    "sha256": "1d7841132d06c0781939d998c69fa8e9b1890c510f4082ff70dafb591ace6cd6",
     "urls": [
-      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk",
-      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk",
-      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.5/orange-manager-1.6.5.apk"
+      "https://gitee.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.6/orange-manager-1.6.6.apk",
+      "https://gh-proxy.org/https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.6/orange-manager-1.6.6.apk",
+      "https://github.com/abai569/orchard-manager-updates/releases/download/manager-v1.6.6/orange-manager-1.6.6.apk"
     ]
   },
-  "notes": "## 1.6.5（构建号 201）\n\n- ADB 重连后先确认电视能执行命令，传包优先使用该设备上成功过的通道。\n- 移除安装流程的固定 8 秒超时。安装应答中断时回读电视上的版本和更新时间，无法确认结果时提示核对，不自动重复安装。\n- TCL 通用版沿用临时停用安装器的流程，结束后恢复本次变更。守护版交给电视上的系统安装器确认。\n- 安装日志区分等待电视确认、需要授权和已核验成功。"
+  "notes": "## 1.6.6（构建号 202）\n\n- **TCL／雷鸟安装解锁改写法**：改用社区实测的 `InstallConfig` 配置写入 `false` 并重启系统安装器，替代原来的临时停用安装器流程，避免安装器停用状态下重启导致电视无法开机；装完自动恢复原配置。"
 }
