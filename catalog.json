@@ -126,17 +126,17 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.7.1.apk",
+      "name": "juguotv-3.7.6.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.7.1",
-      "versionCode": 37710,
+      "versionName": "3.7.6",
+      "versionCode": 37609,
       "minSdk": 19,
-      "size": 14722753,
-      "sha256": "25198276922062faec1f118c678ab9bb3678c09b1329c287f02f80d50f46e65b",
+      "size": 14722617,
+      "sha256": "9b775da97d69f0d23dca34e1dc573c09b958e5331ed807a703764815f79a5221",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk"
       ],
       "notes": "本次升级内容：\n手机端竖屏播放时不再显示右上角时钟（即使已勾选开关），横屏才按开关显示。"
     },
