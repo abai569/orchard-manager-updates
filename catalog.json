@@ -125,19 +125,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.5.9.apk",
+      "name": "juguotv-3.7.6.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.5.9",
-      "versionCode": 37523,
+      "versionName": "3.7.6",
+      "versionCode": 37609,
       "minSdk": 19,
-      "size": 14679984,
-      "sha256": "1cce14ca26914d91788a8dd5603a9e439ff20414aabd9b608a589cc62f2c4374",
+      "size": 14722617,
+      "sha256": "9b775da97d69f0d23dca34e1dc573c09b958e5331ed807a703764815f79a5221",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.9/juguotv-3.7.5.9.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.9/juguotv-3.7.5.9.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.5.9/juguotv-3.7.5.9.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk"
       ],
-      "notes": "本次升级内容：\n双端站点切换不再重复加载：按站点保存列表、分类与滚动位置快照，来回切站秒显、3 分钟内不联网，过期静默核对；「刷新」仍强制重拉。\n修复切站首次上滑松手自动多滑一行多：后台补页改增量追加，手势与惯性期间不回贴滚动位置，站点导航禁焦点。\n修复进详情返回后二级分类横条滚回最前：双端保存并恢复分类/导航横向滚动位置。\n修复手机端点击二级分类/标签/VIP 筛选后列表未回顶：切换筛选维度一律从第一行头部开始。\n防尴尬模糊关眼睛秒出图：双端加载模糊封面时同步预生成并缓存清晰图，切换时保留旧图就地重绑，不再整页重建闪白。\n修复电视端在线升级拉不起系统安装器：改为先调系统安装器、失败再走系统安装会话；安装入口先预检系统是否真的能处理安装包；会话确认页拉不起来时自动放弃会话改走标准安装页；电视端兜底按钮改为「重新调起安装」。\n自更新安装完成后自动重新打开应用，不再像闪退。\n通用版：以上站点切换、滚动与模糊图片改进全部包含。\nPro 版：另含手机互联转码、多站点与站点 so 热更等 Pro 专属能力。"
+      "notes": "本次升级内容：\n新增「吃瓜」站点（多条直连线路自动轮换）并并入「果果」聚合搜索；标题与简介清除平台/推广字眼，过滤纯图文分类，点开图文帖提示后自动移出列表并持久化。\n站点海报下统一只显示中性集数「N集」，连载/完结状态只在详情页显示：黄果按真实完结字段，剧果按官方 status，笔盒/番果显示「已更完」。\n修复笔盒、黄果详情页状态不显示；修复站点防尴尬模糊开关覆盖安装后复位。\n修复站点切线路或二级分类后下滑自动回弹，补齐双端海报预取与秒出。\n修复播放器单集或最后一集上滑常驻提示：改为 2 秒 Toast，不压暗画面。\n修复笔盒 AI短剧分类进不了详情页（多入口轮换 + 分集搜索早停）。\n站点 so 热更 v8 同步发布。"
     },
     {
       "key": "file",
