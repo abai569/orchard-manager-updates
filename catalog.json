@@ -126,19 +126,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.6.apk",
+      "name": "juguotv-3.7.7.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.6",
-      "versionCode": 37609,
+      "versionName": "3.7.7.1",
+      "versionCode": 37710,
       "minSdk": 19,
-      "size": 14722617,
-      "sha256": "9b775da97d69f0d23dca34e1dc573c09b958e5331ed807a703764815f79a5221",
+      "size": 14722753,
+      "sha256": "25198276922062faec1f118c678ab9bb3678c09b1329c287f02f80d50f46e65b",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6/juguotv-3.7.6.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.1/juguotv-3.7.7.1.apk"
       ],
-      "notes": "本次升级内容：\n新增「吃瓜」站点（多条直连线路自动轮换）并并入「果果」聚合搜索；标题与简介清除平台/推广字眼，过滤纯图文分类，点开图文帖提示后自动移出列表并持久化。\n站点海报下统一只显示中性集数「N集」，连载/完结状态只在详情页显示：黄果按真实完结字段，剧果按官方 status，笔盒/番果显示「已更完」。\n修复笔盒、黄果详情页状态不显示；修复站点防尴尬模糊开关覆盖安装后复位。\n修复站点切线路或二级分类后下滑自动回弹，补齐双端海报预取与秒出。\n修复播放器单集或最后一集上滑常驻提示：改为 2 秒 Toast，不压暗画面。\n修复笔盒 AI短剧分类进不了详情页（多入口轮换 + 分集搜索早停）。\n站点 so 热更 v8 同步发布。"
+      "notes": "本次升级内容：\n手机端竖屏播放时不再显示右上角时钟（即使已勾选开关），横屏才按开关显示。"
     },
     {
       "key": "file",
