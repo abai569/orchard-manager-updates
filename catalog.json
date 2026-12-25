@@ -126,19 +126,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.7.4.apk",
+      "name": "juguotv-3.7.7.5.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.7.4",
-      "versionCode": 37720,
+      "versionName": "3.7.7.5",
+      "versionCode": 37721,
       "minSdk": 19,
-      "size": 14729915,
-      "sha256": "7a8af45db4a934ae2e4f4b7dc2c0fb99a6e199ed47d52ae6feb6b8fa4ff55ad7",
+      "size": 14729922,
+      "sha256": "76615739e565c343b295e30d3579206cad079986dd6c47646ad33def1d996e89",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.5/juguotv-3.7.7.5.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.5/juguotv-3.7.7.5.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.5/juguotv-3.7.7.5.apk"
       ],
-      "notes": "本次升级内容：\n吃瓜前两个二级分类更名为「今日吃瓜」「AI短剧」，内容不变。"
+      "notes": "本次升级内容：\n手机端站点播放支持下一集预取，切换下一集更顺畅。"
     },
     {
       "key": "file",
