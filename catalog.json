@@ -126,19 +126,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.7.3.apk",
+      "name": "juguotv-3.7.7.4.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.7.3",
-      "versionCode": 37719,
+      "versionName": "3.7.7.4",
+      "versionCode": 37720,
       "minSdk": 19,
-      "size": 14729913,
-      "sha256": "452346398a857307c6095cddb36dda71507989dfc3999c70e621ece5652f00a2",
+      "size": 14729915,
+      "sha256": "7a8af45db4a934ae2e4f4b7dc2c0fb99a6e199ed47d52ae6feb6b8fa4ff55ad7",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.3/juguotv-3.7.7.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.3/juguotv-3.7.7.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.3/juguotv-3.7.7.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7.4/juguotv-3.7.7.4.apk"
       ],
-      "notes": "本次升级内容：\n优化电视端播放遇到 HTTP 502 时的自动恢复和提示，补充调试日志。"
+      "notes": "本次升级内容：\n吃瓜前两个二级分类更名为「今日吃瓜」「AI短剧」，内容不变。"
     },
     {
       "key": "file",
