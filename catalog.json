@@ -126,19 +126,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.6.1.apk",
+      "name": "juguotv-3.7.7.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.6.1",
-      "versionCode": 37610,
+      "versionName": "3.7.7",
+      "versionCode": 37716,
       "minSdk": 19,
-      "size": 14722746,
-      "sha256": "888ca0aaef26b1396c7537c7efdd0682554a9be57a5db0117f87d8c52c935e98",
+      "size": 14729069,
+      "sha256": "2063ff8e9a0e4546bca88c0ef5f8ff47925680a550f7abba708fe29152b2c88b",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6.1/juguotv-3.7.6.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6.1/juguotv-3.7.6.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.6.1/juguotv-3.7.6.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7/juguotv-3.7.7.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7/juguotv-3.7.7.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.7/juguotv-3.7.7.apk"
       ],
-      "notes": "本次升级内容：\n手机端竖屏播放时不再显示右上角时钟（即使已勾选开关），横屏才按开关显示。"
+      "notes": "本次升级内容：\n优化手机端列表加载和滑动，修复部分榜单及站点翻页异常。\n修复手机搜索结果留空、从详情返回重新搜索和跳顶的问题。\n改善站点搜索信息和部分海报显示，简化「已看完」提示。"
     },
     {
       "key": "file",
