@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.6",
-      "versionCode": 363,
+      "versionName": "2.2.7",
+      "versionCode": 364,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.6",
-          "versionCode": 363,
-          "name": "ChenglongTV-2.2.6.apk",
-          "size": 10289294,
-          "sha256": "95eebb4148d229d6c8471260d13e77e43249d6fa0b9e442675b41fbf495bdd99",
+          "versionName": "2.2.7",
+          "versionCode": 364,
+          "name": "ChenglongTV-2.2.7.apk",
+          "size": 10305103,
+          "sha256": "af7b6e7c7971ebd0706ebcbf316b8a4f923d696791f36b159059391511e2eb80",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.6-G.apk",
-          "size": 10288307,
-          "sha256": "91f5c6063de025a67f4c6e10d8eae42b99ca5b9951a238c65573cc923a7568c1",
+          "name": "ChenglongTV-2.2.7-G.apk",
+          "size": 10304392,
+          "sha256": "02f63d2af52043adfafa5dbe70cab2054342f1dcd7bc0d38919f88d6ccbedbf8",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.6/ChenglongTV-2.2.6-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.2.7/ChenglongTV-2.2.7-G.apk"
           ],
-          "versionName": "2.2.6",
-          "versionCode": 363,
+          "versionName": "2.2.7",
+          "versionCode": 364,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,8 +59,18 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "notesHistory": [
+        {
+          "v": "2.2.7",
+          "zh": [
+            "守护兼容性大批量对齐：补齐上游 2.33–2.36 的守护边界修复，覆盖小米儿童桌面、FallbackHome、京东桌面、无信号输入页、Home 键结束屏保、CEC 唤醒复查、投屏播放页放行、晚到按键与开机窗口期等场景；通用版与 G 版守护行为一致，两版差别仍只在是否声明 HOME。",
+            "新增「自检后台拉起守护」：桌面配置页加入实测按钮，自动退到后台并用守护相同方式拉回橙龙桌面，直接判断这台电视是否允许后台自启；失败时给通知提示检查自启动权限。",
+            "诊断更准确：反馈报告与桌面配置页区分「无障碍已在设置里列出」与「服务实际绑定运行」，不再把只列出未绑定的状态误判为守护已生效。",
+            "机型适配：内置 TCL／雷鸟 MT5879 新固件（2026100921 起）的按键过滤策略，待机后一次按电源键即可点亮（按 Home 会先闪一下原厂桌面）；酷开 Android 12 改用 Home intent 拉回；开机指定启动的 App 本身也是桌面时不再被误关；海尔 Amlogic 信源切换与 Unionman 盒子开机崩溃修复。",
+            "屏保设置：新增屏保位置说明显示开关。"
+          ]
+        },
         {
           "v": "2.2.6",
           "zh": [
@@ -89,13 +99,6 @@
           "zh": [
             "跟随 App 壁纸重做：选中跟随 App 壁纸后，桌面会浮起当前 App 的图标群，大小错落、带主题色光带和上下浮动；图标样式跟随桌面设置（方形图标或横幅），近处清晰、远处虚化，切换 App 时位置与配色一起变化。",
             "图标避让：图标群避开时钟与底部 Dock，不重叠、不出屏；尺寸收敛，不再遮挡桌面信息。"
-          ]
-        },
-        {
-          "v": "2.2.2",
-          "zh": [
-            "通用版开机隔离：通用版不再执行守护自愈、开机接管或无障碍恢复链，避免在 TCL 等电视上与系统开机调度冲突。",
-            "通用版保持纯 HOME：标准版移除守护开机、无障碍、通知监听和使用记录守护组件；守护能力只保留在 G 版。"
           ]
         }
       ]
