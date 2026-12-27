@@ -141,7 +141,7 @@
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.3/juguotv-3.7.8.3.apk",
         "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.3/juguotv-3.7.8.3.apk"
       ],
-      "notes": "本次升级内容：\n"
+      "notes": "本次升级内容：\n弹幕显示区域改为 3/4/5/6 行可选，默认 3 行。\n修复后台切回前台后「无法解析服务器域名」需从头播放的问题，支持接着播。"
     },
     {
       "key": "file",
