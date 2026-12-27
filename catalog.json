@@ -129,19 +129,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.7.8.2.apk",
+      "name": "juguotv-3.7.8.3.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.7.8.2",
-      "versionCode": 37802,
+      "versionName": "3.7.8.3",
+      "versionCode": 37803,
       "minSdk": 19,
-      "size": 14731281,
-      "sha256": "1ae450a8ad051078e3ec03725bc4d88d5275c4f3d9d6b143939887d4f955ed58",
+      "size": 14731678,
+      "sha256": "4d3f61a5ec688b6251022ad4e2e23bc73e304d959d1b19922fc09e677ffe8ff0",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.2/juguotv-3.7.8.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.2/juguotv-3.7.8.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.2/juguotv-3.7.8.2.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.3/juguotv-3.7.8.3.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.3/juguotv-3.7.8.3.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.7.8.3/juguotv-3.7.8.3.apk"
       ],
-      "notes": "本次升级内容：\n修复部分电视更新安装失败的问题。"
+      "notes": "本次升级内容：\n"
     },
     {
       "key": "file",
