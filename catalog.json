@@ -129,19 +129,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.0.apk",
+      "name": "juguotv-3.8.1.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.0",
-      "versionCode": 38000,
+      "versionName": "3.8.1",
+      "versionCode": 38100,
       "minSdk": 19,
-      "size": 14741472,
-      "sha256": "1c1b7a2d564a112c5ed45bae1122ea16ebac5ad6ad07b160959ba95dff5f4cc2",
+      "size": 14789476,
+      "sha256": "14c76ad96d812ef2ed301b0583d3a1aa06613dedbb5157ff6b1a4685c906012d",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.0/juguotv-3.8.0.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.0/juguotv-3.8.0.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.0/juguotv-3.8.0.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk"
       ],
-      "notes": "本次升级内容：\n修复弹幕密度抽样：整集弹幕改为从头到尾均匀显示，不再只集中在片尾。\n修复切换弹幕行数/密度/速度等设置后旧轨道残留、不立即生效的问题，并防止行数变少时越界。"
+      "notes": "本次升级内容：\n弹幕全片收齐去重、均匀抽样覆盖整集，电视/手机显示字号与透明度统一，重复合并、密度、速度、不透明度随备份和跨设备同步生效。\n修复跨设备播放进度互相覆盖：同步进来的更高集号不再被本机周期保存打回，已删除记录的旧进度不会复活。\n优化局域网同步：手机端独立「局域网同步」通知且退后台自动停止，失联设备自动退避并移除，同步不再抢占播放器恢复。\n优化取流与缓存：换链/降档/账号切换不再误命中旧缓存，缓存支持断点续传与防误删；取流失败先重取地址再降档，手动切画质重置重试预算。\n修复回前台续播：重绑画面并恢复倍速，增加复查兜底，避免后台切回后停在黑屏或缓冲。\n修复更新安装旧会话广播误删新安装包；内置站点核心 so 更新，so 热更失败原因区分显示。"
     },
     {
       "key": "file",
