@@ -138,19 +138,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.1.apk",
+      "name": "juguotv-3.8.2.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.1",
-      "versionCode": 38100,
+      "versionName": "3.8.2",
+      "versionCode": 38203,
       "minSdk": 19,
-      "size": 14789476,
-      "sha256": "14c76ad96d812ef2ed301b0583d3a1aa06613dedbb5157ff6b1a4685c906012d",
+      "size": 14670168,
+      "sha256": "6db56fceb4eb05b5c1085bcd404e7c9f5b7dbf10e62c14a9626e5b0ece69762c",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.1/juguotv-3.8.1.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.2/juguotv-3.8.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.2/juguotv-3.8.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.2/juguotv-3.8.2.apk"
       ],
-      "notes": "本次升级内容：\n弹幕全片收齐去重、均匀抽样覆盖整集，电视/手机显示字号与透明度统一，重复合并、密度、速度、不透明度随备份和跨设备同步生效。\n修复跨设备播放进度互相覆盖：同步进来的更高集号不再被本机周期保存打回，已删除记录的旧进度不会复活。\n优化局域网同步：手机端独立「局域网同步」通知且退后台自动停止，失联设备自动退避并移除，同步不再抢占播放器恢复。\n优化取流与缓存：换链/降档/账号切换不再误命中旧缓存，缓存支持断点续传与防误删；取流失败先重取地址再降档，手动切画质重置重试预算。\n修复回前台续播：重绑画面并恢复倍速，增加复查兜底，避免后台切回后停在黑屏或缓冲。\n修复更新安装旧会话广播误删新安装包；内置站点核心 so 更新，so 热更失败原因区分显示。"
+      "notes": "本次升级内容：\n优化连播与下一集秒播：下一集提前预热首片并常驻直切槽，自动连播和手动下一集复用预热源直接换源，首帧出画更快、不再闪黑屏。\n优化站点播放与预取：站点 HLS 提前解析地址并预拉清单与前两个分片到内存，切集保留画面直接换源；非 HLS 站点剧正常进入首片预热；手机端同步站点预取与换源逻辑。\n修复局域网记录同步失败：修复同步客户端读响应头时丢失正文导致设备互扫为空、拉取记录解析失败的问题，盒子和电视可正常双向同步观看记录。\n修复后台听剧与切回播放：后台听剧每 8 秒自动保存进度，播完/切集/退出同步落盘；点灵动岛回前台直接取回播放器继续播放，不再停掉声音或回到首页。\n修复更新与设置细节：更新安装只弹一次系统确认窗口；播放器新增 1.1 倍速；分类页切换筛选后顶栏向下焦点跟随当前筛选项。"
     },
     {
       "key": "file",
