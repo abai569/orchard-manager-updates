@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.9.10",
-      "versionCode": 393,
+      "versionName": "2.3.0",
+      "versionCode": 395,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.9.10",
-          "versionCode": 393,
-          "name": "ChenglongTV-2.9.10.apk",
-          "size": 10069808,
-          "sha256": "8e3be995586454d0781af2d23422e9fcd3c50af978c22c2e82215ba119310c42",
+          "versionName": "2.3.0",
+          "versionCode": 395,
+          "name": "ChenglongTV-2.3.0.apk",
+          "size": 10069804,
+          "sha256": "e6aedc0c6f035722bf0279b4727755abf60e63a4838c848831f9c27ae52f27de",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.9.10-G.apk",
-          "size": 10069155,
-          "sha256": "002bdb555505d16e5d35fcd48fcf271c16b5ef1e7891a9ae82e9c0a3118753f1",
+          "name": "ChenglongTV-2.3.0-G.apk",
+          "size": 10069223,
+          "sha256": "1bb9e4f3398ae391a1cad12c2a43fd3f9c69885283e7f55ac54ad0aa40afff9f",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.9.10/ChenglongTV-2.9.10-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk"
           ],
-          "versionName": "2.9.10-guard",
-          "versionCode": 393,
+          "versionName": "2.3.0-guard",
+          "versionCode": 395,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -203,20 +203,20 @@
   },
   "notesHistory": [
     {
-      "v": "2.9.10",
+      "v": "2.3.0",
       "zh": [
         "音乐灵动岛：顶部中间小胶囊，橙色转动音符 + 6 根柱形动画 + 歌名滚动，玻璃样式/百分比与 dock 同步；焦点链路「控制中心 → 灵动岛 → 第一个应用」，短按打开播放器、长按暂停/播放；详见 docs/MUSIC-ISLAND-INTEGRATION.md。",
         "跟随 App 背景重做为丝绸光场 + 大图标/羽化次图/失焦散景，按素材自身 alpha 自适应放大裁切消除大圆角图标黑角；横幅仍保持 2:1。",
-        "修复低配误判（2GB 且固件误标 low_ram 不再砍焦点动效）、精简模式提示、桌面本体 logo 18% 圆角、长按与媒体会话初始化重试、GuardHealth 诊断判定。"
+        "修复焦点进灵动岛后应用焦点动效丢失、低配误判、精简模式提示、桌面本体 logo 18% 圆角、长按与媒体会话初始化重试、GuardHealth 诊断判定。"
       ],
       "en": [
         "Music island in the top centre: spinning orange note, 6 animated bars, marquee title, glass synced with the dock; focus chain control centre -> island -> first app; tap opens the player, long press toggles play/pause.",
         "Follow-App wallpaper rebuilt with a silk light field and alpha-aware icon zoom/crop to remove dark corners on squircle icons; banners stay 2:1.",
-        "Fixed low-RAM misdetection, added Lite-mode hints, 18% rounded launcher icon, long-press/session init retries and GuardHealth diagnostics."
+        "Fixed lost focus animation after visiting the music island, low-RAM misdetection, Lite-mode hints, 18% rounded launcher icon, long-press/session init retries and GuardHealth diagnostics."
       ]
     },
     {
-      "v": "2.3.0",
+      "v": "2.9.10",
       "zh": [
         "音乐灵动岛：顶部中间小胶囊，橙色转动音符 + 6 根柱形动画 + 歌名滚动，玻璃样式/百分比与 dock 同步；焦点链路「控制中心 → 灵动岛 → 第一个应用」，短按打开播放器、长按暂停/播放；详见 docs/MUSIC-ISLAND-INTEGRATION.md。",
         "跟随 App 背景重做为丝绸光场 + 大图标/羽化次图/失焦散景，按素材自身 alpha 自适应放大裁切消除大圆角图标黑角；横幅仍保持 2:1。",
