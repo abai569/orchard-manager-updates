@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.2.9",
-      "versionCode": 386,
+      "versionName": "2.3.0",
+      "versionCode": 392,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.2.9",
-          "versionCode": 386,
-          "name": "ChenglongTV-2.2.9.apk",
-          "size": 10065892,
-          "sha256": "56439231c99046b0ffe785f43c2258eddad6a7acffee3cf319b648e10e372272",
+          "versionName": "2.3.0",
+          "versionCode": 392,
+          "name": "ChenglongTV-2.3.0.apk",
+          "size": 10069788,
+          "sha256": "d2ba8f483675bf260d8703e996f828fd458b9a27d0f48263a56ad69f872d9daf",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.2.9-G.apk",
-          "size": 10066025,
-          "sha256": "c5d37c7dbae17a01ef96fe4a6316ed6ebe1fa81645905776dca43a61a33d11a4",
+          "name": "ChenglongTV-2.3.0-G.apk",
+          "size": 10069124,
+          "sha256": "17ad7b3b6adbac1c388fc16a9dd844c15a8de31a374f6ad57dbce77ff22d5226",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.2.9/ChenglongTV-2.2.9-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk"
           ],
-          "versionName": "2.2.9-guard",
-          "versionCode": 386,
+          "versionName": "2.3.0-guard",
+          "versionCode": 392,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,7 +59,7 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "notesHistory": [
         {
           "v": "2.2.8",
@@ -200,5 +200,20 @@
   "managerShare": {
     "linkID": "2zwSfi4d0Nsnv",
     "passwd": "6wux"
-  }
+  },
+  "notesHistory": [
+    {
+      "v": "2.3.0",
+      "zh": [
+        "音乐灵动岛：顶部中间小胶囊，橙色转动音符 + 6 根柱形动画 + 歌名滚动，玻璃样式/百分比与 dock 同步；焦点链路「控制中心 → 灵动岛 → 第一个应用」，短按打开播放器、长按暂停/播放；详见 docs/MUSIC-ISLAND-INTEGRATION.md。",
+        "跟随 App 背景重做为丝绸光场 + 大图标/羽化次图/失焦散景，按素材自身 alpha 自适应放大裁切消除大圆角图标黑角；横幅仍保持 2:1。",
+        "修复低配误判（2GB 且固件误标 low_ram 不再砍焦点动效）、精简模式提示、桌面本体 logo 18% 圆角、长按与媒体会话初始化重试、GuardHealth 诊断判定。"
+      ],
+      "en": [
+        "Music island in the top centre: spinning orange note, 6 animated bars, marquee title, glass synced with the dock; focus chain control centre -> island -> first app; tap opens the player, long press toggles play/pause.",
+        "Follow-App wallpaper rebuilt with a silk light field and alpha-aware icon zoom/crop to remove dark corners on squircle icons; banners stay 2:1.",
+        "Fixed low-RAM misdetection, added Lite-mode hints, 18% rounded launcher icon, long-press/session init retries and GuardHealth diagnostics."
+      ]
+    }
+  ]
 }
