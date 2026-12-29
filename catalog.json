@@ -138,19 +138,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.3.apk",
+      "name": "juguotv-3.8.4.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.3",
-      "versionCode": 38300,
+      "versionName": "3.8.4",
+      "versionCode": 38400,
       "minSdk": 19,
-      "size": 14671063,
-      "sha256": "1e1f45b5a473f6c5ff9bfa248375ac1f41ee28ad84a635ff0fc0205580faa8bc",
+      "size": 14671438,
+      "sha256": "abcba3986d7f3847715ecafc818950ca7f64c14114209d978eb2fdf03091519f",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.3/juguotv-3.8.3.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.3/juguotv-3.8.3.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.3/juguotv-3.8.3.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk"
       ],
-      "notes": "本次升级内容：\n优化后台听剧切回画面：听剧期间保留视频画面通道与解码器，点灵动岛回前台直接亮回原画面继续播放，不再出现约半秒的黑屏重建。\n优化听剧后的连续切集：从听剧切回播放器画面后立即恢复预取下一集，自动连播和手动切下一集直接复用预取槽换源，不再回退冷启动、不再卡顿转圈。\n修复听剧自动切集后的进度与句柄衔接：听剧期间若已自动切到下一集，取回播放器时同步交回最新流句柄，避免旧句柄残留或进度对不上。\n加强后台听剧稳定性：听剧期间播放器活动销毁时不再误释放正在交接的播放器和流资源，退出听剧后画面与进度正常恢复。"
+      "notes": "本次升级内容：\n优化播放进度条流畅度：电视端与手机端的播放进度条改为跟随屏幕刷新率逐帧平滑推进，不再每秒一顿一顿跳动。\n优化进度条刻度精度与跟手细节：电视端主进度条提升刻度精度，短剧集也能连续平滑走动；手机端手指拖动进度条时不回跳，松手后立即平滑恢复。\n降低后台开销：进度条平滑刷新仅在播放前台与画面可见时工作，暂停或切后台自动停止，存进度、预取与设备同步逻辑保持不变。\n修复点灵动岛通知回画面异常：修复后台听剧时点灵动岛通知本体回画面，偶尔出现进度条不走、控制栏不自动收起的问题，回画面直接接着当前画面和进度继续播放。\n修复点灵动岛通知回画面异常：修复后台听剧时点灵动岛通知本体回画面，偶尔出现进度条不走、控制栏不自动收起的问题，回画面直接接着当前画面和进度继续播放。"
     },
     {
       "key": "file",
