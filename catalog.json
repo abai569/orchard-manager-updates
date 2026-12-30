@@ -138,19 +138,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.4.apk",
+      "name": "juguotv-3.8.5.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.4",
-      "versionCode": 38400,
+      "versionName": "3.8.5",
+      "versionCode": 38500,
       "minSdk": 19,
-      "size": 14671438,
-      "sha256": "abcba3986d7f3847715ecafc818950ca7f64c14114209d978eb2fdf03091519f",
+      "size": 14681043,
+      "sha256": "eb5b050d1a4578a8ef5b11d14c00bb24d08a98b3cd242e62676f633723da0292",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.4/juguotv-3.8.4.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.5/juguotv-3.8.5.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.5/juguotv-3.8.5.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.5/juguotv-3.8.5.apk"
       ],
-      "notes": "本次升级内容：\n优化播放进度条流畅度：电视端与手机端的播放进度条改为跟随屏幕刷新率逐帧平滑推进，不再每秒一顿一顿跳动。\n优化进度条刻度精度与跟手细节：电视端主进度条提升刻度精度，短剧集也能连续平滑走动；手机端手指拖动进度条时不回跳，松手后立即平滑恢复。\n降低后台开销：进度条平滑刷新仅在播放前台与画面可见时工作，暂停或切后台自动停止，存进度、预取与设备同步逻辑保持不变。\n修复点灵动岛通知回画面异常：修复后台听剧时点灵动岛通知本体回画面，偶尔出现进度条不走、控制栏不自动收起的问题，回画面直接接着当前画面和进度继续播放。\n修复点灵动岛通知回画面异常：修复后台听剧时点灵动岛通知本体回画面，偶尔出现进度条不走、控制栏不自动收起的问题，回画面直接接着当前画面和进度继续播放。"
+      "notes": "本次升级内容：\n手机端详情页选集对齐电视端：每批 100 集、从第 1 集铺到当前集并支持上下滑动加载，顶部信息与两行按钮固定不随集数滚动；从播放器返回自动定位到刚播的那一集。\n双端作品列表统一：相关作品、其他季、出品方作品、主演作品统一为竖版海报 + 剧名 +「集数 · 类型」+「第N季 · 已上线 / 预约」；其他季补上最新待上线季并支持一键预约；手机端统一弹窗展示。\n搜索页卡片补出类型：与首页/榜单同源解析官方类型字段，副标题显示「N集 · 类型」；切导航或进出详情后再回搜索直接复用原结果页与滚动位置，不再重复发起搜索。\n进度条样式与显隐统一：双端主进度条改白色、手机端去掉圆形滑块，迷你进度条保留橙色；控制栏弹出时迷你条一律隐藏；设置里的播放器显隐开关实时生效。\n双端本地收藏打通：手机界面与电视界面共用同一份本地收藏与观看历史，切换设备类型不再出现收藏不一致；本机收藏与账户收藏、历史页均显示线路名字（笔盒 / 吃瓜 / 红果等）。\n手机端弹窗与文案优化：作品弹窗圆角改小并留内边距，卡片文字不再被圆角切掉；按钮文案统一为「播第N集」「跳转」「出品方作品」；电视端选集提示改为橙色字。"
     },
     {
       "key": "file",
