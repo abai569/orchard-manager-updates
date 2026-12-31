@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "apps": [
     {
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.3.1",
-      "versionCode": 396,
+      "versionName": "2.3.2",
+      "versionCode": 398,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.3.1",
-          "versionCode": 396,
-          "name": "ChenglongTV-2.3.1.apk",
-          "size": 10069732,
-          "sha256": "01fc87108e650be07447f540955d99191247212b536416a388917f64892a2b38",
+          "versionName": "2.3.2",
+          "versionCode": 398,
+          "name": "ChenglongTV-2.3.2.apk",
+          "size": 10071530,
+          "sha256": "88c1ecd6279bd4522f3a1e4ff2a048db6609f2762d713fe0e8a45618deb2d4fa",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.3.1-G.apk",
-          "size": 10069477,
-          "sha256": "acf7d56eccee5a893304a7fda5a796e0ca106d893cecd9f1957a3b9962dd08e5",
+          "name": "ChenglongTV-2.3.2-G.apk",
+          "size": 10070274,
+          "sha256": "82702a624b86f32de8d59ca4a3400c3ff0b6b36f3e712435158da8ffc79c59e0",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.2/ChenglongTV-2.3.2-G.apk"
           ],
-          "versionName": "2.3.1-guard",
-          "versionCode": 396,
+          "versionName": "2.3.2-guard",
+          "versionCode": 398,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -61,6 +61,17 @@
       },
       "updated": "2026-12-31",
       "notesHistory": [
+        {
+          "v": "2.3.2",
+          "zh": [
+            "扫码设置修复：本地设置服务 8899 端口被占用时自动改用 8900/8901/8902，二维码与页面地址使用实际监听端口，不再提示「电视设置服务启动失败」。",
+            "诊断增强：设置服务启动失败的原因（异常类型与信息）现在显示在页面上并写入诊断日志，上传日志时一并带出 AerialPhone 日志。"
+          ],
+          "en": [
+            "Phone settings QR: when port 8899 is taken, the local settings server now falls back to 8900/8901/8902 and the QR code and page address use the port actually bound.",
+            "Diagnostics: a failed settings-server start now shows its reason (exception type and message) on the page and records it in the uploaded diagnostics log, including AerialPhone."
+          ]
+        },
         {
           "v": "2.3.1",
           "zh": [
