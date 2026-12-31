@@ -6,8 +6,8 @@
       "key": "desktop",
       "name": "橙龙TV",
       "packageName": "app.chenglong.tv",
-      "versionName": "2.3.0",
-      "versionCode": 395,
+      "versionName": "2.3.1",
+      "versionCode": 396,
       "minSdk": 21,
       "abi": [
         "arm64-v8a",
@@ -17,31 +17,31 @@
       ],
       "variants": {
         "standard": {
-          "versionName": "2.3.0",
-          "versionCode": 395,
-          "name": "ChenglongTV-2.3.0.apk",
-          "size": 10069804,
-          "sha256": "e6aedc0c6f035722bf0279b4727755abf60e63a4838c848831f9c27ae52f27de",
+          "versionName": "2.3.1",
+          "versionCode": 396,
+          "name": "ChenglongTV-2.3.1.apk",
+          "size": 10069732,
+          "sha256": "01fc87108e650be07447f540955d99191247212b536416a388917f64892a2b38",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1.apk"
           ],
           "packageName": "app.chenglong.tv"
         },
         "guard": {
-          "name": "ChenglongTV-2.3.0-G.apk",
-          "size": 10069223,
-          "sha256": "1bb9e4f3398ae391a1cad12c2a43fd3f9c69885283e7f55ac54ad0aa40afff9f",
+          "name": "ChenglongTV-2.3.1-G.apk",
+          "size": 10069477,
+          "sha256": "acf7d56eccee5a893304a7fda5a796e0ca106d893cecd9f1957a3b9962dd08e5",
           "urls": [
-            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
-            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
-            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk",
-            "https://github.com/abai569/chenglongtv/releases/download/2.3.0/ChenglongTV-2.3.0-G.apk"
+            "https://gitee.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
+            "https://gh-proxy.org/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
+            "https://gh.monlor.com/https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk",
+            "https://github.com/abai569/chenglongtv/releases/download/2.3.1/ChenglongTV-2.3.1-G.apk"
           ],
-          "versionName": "2.3.0-guard",
-          "versionCode": 395,
+          "versionName": "2.3.1-guard",
+          "versionCode": 396,
           "packageName": "app.chenglong.tv"
         },
         "lite": {
@@ -59,8 +59,19 @@
           "minSdk": 14
         }
       },
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "notesHistory": [
+        {
+          "v": "2.3.1",
+          "zh": [
+            "主页键接管：新增应用级 Home 广播监听（不依赖无障碍），收到 homekey 立即把桌面拉回前台；守护在默认桌面放行 Home 后 500ms 兜底补拉，解决部分 TCL 固件按主页键只能返回退出的问题。",
+            "灵动岛焦点复位：修复有歌进岛后音乐停止或返回应用时应用焦点动效被卡住关闭的问题；焦点链路「控制中心 → 灵动岛 → 第一个应用」完整生效。"
+          ],
+          "en": [
+            "Home key: added an application-level homekey broadcast watch independent of accessibility, plus a 500 ms guard fallback after leaving Home to the system; fixes firmwares where Home could only back out of apps.",
+            "Music island focus: reset the island focus flag when music stops or focus returns to an app, so app focus effects never stay disabled."
+          ]
+        },
         {
           "v": "2.2.8",
           "zh": [
