@@ -160,19 +160,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.8.apk",
+      "name": "juguotv-3.8.9.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.8",
-      "versionCode": 38800,
+      "versionName": "3.8.9",
+      "versionCode": 38900,
       "minSdk": 19,
-      "size": 14654105,
-      "sha256": "93167756a5704d82c08e27cf68849c120dd977318dec16ec970dc1ac2be18e18",
+      "size": 14652753,
+      "sha256": "15d19c48f54a1e15aa28ff52e105abed33f4f60a3ad7d9846d3f7568882b221f",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.9/juguotv-3.8.9.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.9/juguotv-3.8.9.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.9/juguotv-3.8.9.apk"
       ],
-      "notes": "本次升级内容：\n手机端同步服务恢复后台常驻，退到后台后仍可供电视端同步播放进度。"
+      "notes": "本次升级内容：\n兼容 Android 4.4：修复老设备上若干 API 兼容导致的潜在崩溃隐患。"
     },
     {
       "key": "file",
