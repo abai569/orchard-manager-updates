@@ -160,19 +160,19 @@
     },
     {
       "key": "juguo",
-      "name": "juguotv-3.8.7.apk",
+      "name": "juguotv-3.8.8.apk",
       "packageName": "com.juguo.tv",
-      "versionName": "3.8.7",
-      "versionCode": 38700,
+      "versionName": "3.8.8",
+      "versionCode": 38800,
       "minSdk": 19,
-      "size": 14654500,
-      "sha256": "0832238c172110b43591a212a309ac7519aa4524a1b9abbc2117e2376c06c059",
+      "size": 14654105,
+      "sha256": "93167756a5704d82c08e27cf68849c120dd977318dec16ec970dc1ac2be18e18",
       "urls": [
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.7/juguotv-3.8.7.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.7/juguotv-3.8.7.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.7/juguotv-3.8.7.apk"
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.8.8/juguotv-3.8.8.apk"
       ],
-      "notes": "本次升级内容：\n站点线路改为远程配置：吃瓜、黄果、笔盒、剧果换用新线路，失效域名自动剔除。\n站点全链路统一为热更 so：目录、搜索、详情、取流、封面统一走同一套解析。\n修复笔盒同名剧重复显示与同集重复：搜索高亮标签、书名号和集号解析已修正。\n修复站点二级分类消失的问题。\n修复站点详情返回列表时滚动位置回跳的问题。\n电视端详情页优化：出品方作品、相关作品、其他季海报条支持遥控器焦点操作，焦点框不再被海报遮挡，选集提示行增加间距。\n移除已下线的鬼片、韩小圈残留入口与文案。"
+      "notes": "本次升级内容：\n手机端同步服务恢复后台常驻，退到后台后仍可供电视端同步播放进度。"
     },
     {
       "key": "file",
