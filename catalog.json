@@ -163,10 +163,10 @@
       "name": "juguotv-3.9.0.apk",
       "packageName": "com.juguo.tv",
       "versionName": "3.9.0",
-      "versionCode": 39001,
+      "versionCode": 39003,
       "minSdk": 19,
-      "size": 14674676,
-      "sha256": "5dc38dbb0e57b9fb05a456927f4a02feeb1a1b1cfc0c6b7beb76acbca1b975b1",
+      "size": 14673931,
+      "sha256": "9c8f61968223e962c5b3823cdb9206f5e9609f677b5ac6a1738890db873b361a",
       "urls": [
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
