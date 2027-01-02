@@ -163,16 +163,16 @@
       "name": "juguotv-3.9.0.apk",
       "packageName": "com.juguo.tv",
       "versionName": "3.9.0",
-      "versionCode": 39000,
+      "versionCode": 39001,
       "minSdk": 19,
-      "size": 14674645,
-      "sha256": "f0ae1ceabf38c9b46b15867b816071e0d818e95e2f8475f3ba494a18bb76e4fb",
+      "size": 14674676,
+      "sha256": "5dc38dbb0e57b9fb05a456927f4a02feeb1a1b1cfc0c6b7beb76acbca1b975b1",
       "urls": [
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
         "https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk"
       ],
-      "notes": "本次升级内容：\n兼容 Android 4.4：修复老设备上若干 API 兼容导致的潜在崩溃隐患。"
+      "notes": "本次升级内容：\n兼容 Android 4.4：修复老设备上若干 API 兼容导致的潜在崩溃隐患。\n修复电视端下一集预排队列，切集恢复流畅。"
     },
     {
       "key": "file",
